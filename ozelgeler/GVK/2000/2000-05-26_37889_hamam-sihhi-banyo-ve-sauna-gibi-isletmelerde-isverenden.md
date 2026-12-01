@@ -1,0 +1,13 @@
+---
+id: 37889
+tarih: "2000-05-26"
+ozelge_no: "B.07.0.GEL.0.44/4401-258/24918"
+kanun_no: "193"
+kanun: "GELİR VERGİSİ KANUNU"
+kanun_id: "433"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/433/ozelge/37889"
+---
+
+# Hamam, sıhhi banyo ve sauna gibi işletmelerde işverenden ücret almadan sadece bahşişle çalışan personelin 01.01.1999 tarihinden önce götürü ücretli, 01.01.1999 tarihinden itibaren ise 4369 sayılı Kanun uyarınca diğer ücretli olarak vergilendirilmesi gerek
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 26.05.2000 SAYI : B.07.0.GEL.0.44/4401-258/24918 KONU : Hamam vb. işletmelerde yıkayıcı ve masajcı olarak çalışan personelin nasıl vergilendirileceği hk. ................... İLGİ : 29.06.1999 tarih ve 1/B-47 sayılı yazınız. İlgide kayıtlı yazınızın incelenmesinden; hamam, sıhhi banyo ve sauna işletmelerinde yıkayıcı ve masajcı olarak çalışan personelin vergilendirilmesi konusunda tereddüte düşüldüğü anlaşılmıştır. Hamam, sıhhi banyo ve sauna gibi işletmelerde yıkayıcı ve masajcı olarak çalışan bu personelin her ne kadar işletme sahibinden doğrudan ücret almasa da müşterilere belirlenen tarifeler çerçevesinde vermiş oldukları hizmetlerin serbest meslek faaliyeti olarak değerlendirilmemesi gerekir. Diğer taraftan, 94 Seri No.lu Gelir Vergisi Genel Tebliği'nin giriş bölümünde yapılan açıklamalarda; büyük otel, gazino, lokanta ve kulüplerde çalışmakta olup bu müesseselerden hiçbir ücret almadan sadece müşteriden servis, garson ücreti ve bahşiş gibi namlarla alınan paralar tamamen kendilerine terkedilenlerin götürü ücret olarak vergilendirileceği, çalıştıkları müesseselerden her ne nam ile olursa olsun herhangi bir ücret alınması halinde ise bunların her iki istihkakının toplamı üzerinden tevkif suretiyle vergilendirileceği belirlenmiştir. Ayrıca, 3 Seri No.lu Gelir Vergisi Genel Tebliği ile götürü ücret usulüne alınan hizmet erbabı belirlenmiş olup, tebliğe ekli 1 No.lu Cetvelin eğlence ve istirahat yeri işletenler başlıklı 6 ncı maddesinde erkek ve kadın hamamı işletenlerin yanında çalışanların götürü ücretli olarak vergilendirileceği belirtilmiştir. Bu açıklamalara göre, hamam, sıhhi banyo ve sauna gibi işletmelerde işverenden ücret almadan sadece bahşişle çalışan personelin 01.01.1999 tarihinden önce götürü ücretli, 01.01.1999 tarihinden itibaren ise 4369 sayılı Kanun uyarınca diğer ücretli olarak vergilendirilmesi gerekmektedir. Ancak, çalıştıkları müesseselerden her ne nam ile olursa olsun herhangi bir ücret alınması halinde ise bunların her iki istihkakının toplamı üzerinden tevkif suretiyle vergilendirileceği tabiidir. Bilgi edinilmesini rica ederim. Bakan a.

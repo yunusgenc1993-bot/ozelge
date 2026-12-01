@@ -1,0 +1,13 @@
+---
+id: 37892
+tarih: "1999-12-20"
+ozelge_no: "B.07.0.GEL.0.44/4405-1055/55982"
+kanun_no: "193"
+kanun: "GELİR VERGİSİ KANUNU"
+kanun_id: "433"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/433/ozelge/37892"
+---
+
+# Mükellefin işyerinde yaptığı bisiklet ve motosiklet tamiratında kullandığı yedek parçayı ve diğer malzemeyi müşterisinin getirmesi halinde götürü usulde (01.01.1999 tarihinden itibaren basit usulde) aksi takdirde, gerçek usulde vergilendirilmesi gerekmekt
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 20.12.1999 SAYI : B.07.0.GEL.0.44/4405-1055/55982 KONU : Mükellefin işyerinde yaptığı bisiklet ve motosiklet tamiratında kullandığı yedek parçayı ve diğer malzemeyi müşterisinin getir- mesi halinde, mükellefiyet şeklinin ne olacağı hk. ANKARA VALİLİĞİNE (Defterdarlık : Vasıtasız Vergiler Gelir Müdürlüğü) İLGİ : 24.11.1999 tarih ve 9761 sayılı yazınız. İliniz, ..... Vergi Dairesi Müdürlüğü mükelleflerinden ..... hakkındaki ilgide kayıtlı yazınız ve eklerinin incelenmesinden; adı geçenin, bisiklet ve motosiklet tamirciliği faaliyetinden dolayı götürü usulde ticari kazanç mükellefi iken, 01.04.1995 ve 22245 sayılı Resmi Gazete'de yayımlanan 95/6430 sayılı Bakanlar Kurulu Kararı uyarınca 01.05.1995 tarihinden itibaren gerçek usulde mükellefiyetinin tesis edildiği anlaşılmıştır. Bilindiği üzere; 17.04.1995 tarih ve 20248 sayılı Genel Yazının ikinci paragrafında, "...06.04.1995 tarihli Resmi Gazete'de yayımlanan 183 Seri No.lu Gelir Vergisi Genel Tebliğinde belirtilen esasların ve gerekse aşağıda belirtilen hususların uygulanmasında, mükelleflerin faaliyette bulundukları yörelerin ekonomik özellikleri, iş yerlerinin durumu ve iş hacimlerinin dikkate alınacağı tabiidir." denilmiş olup, 3 numaralı bölümün 3 ve 4. paragraflarında ise; "Buna göre, 95/6430 sayılı Bakanlar Kurulu Kararı kapsamına, motorlu taşıtların bakım ve onarımını, kendi işletmelerinde bulunan yedek parça veya diğer malzemeleri kullanmak suretiyle yapan mükellefler girecektir. Diğer bir ifade ile söz konusu Bakanlar Kurulu Kararı kapsamına, yedek parça ve malzeme müşteriye ait olarak, sadece işçilik almak suretiyle motorlu taşıtların bakım ve onarım işiyle uğraşan mükellefler girmeyecektir." denilmiştir. Dosya ve eklerinin incelenmesinden, mükellefin işyerinde yedek parça bulundurup bulundurmadığına ilişkin herhangi bir tesbitin yapılmadığı anlaşıldığından, mükellefin işyerinde yaptığı bisiklet ve motosiklet tamiratında kullandığı yedek parçayı ve diğer malzemeyi müşterisinin getirmesi halinde götürü usulde (01.01.1999 tarihinden itibaren basit usulde) aksi takdirde, gerçek usulde vergilendirilmesi gerekmektedir. Bilgi edinilmesini ve gereğinin buna göre yerine getirilmesi ile neticesinden adı geçene de bilgi verilmesini rica ederim. Bakan a.

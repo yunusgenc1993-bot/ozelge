@@ -1,0 +1,13 @@
+---
+id: 38283
+tarih: "1998-09-07"
+ozelge_no: "B.07.0.GEL.0.65/6516-31774"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/ozelge/38283"
+---
+
+# Yeni alınan ödeme kaydedici cihazı 15 gün içerisinde vergi dairesine kaydettirip ödeme kaydedici cihaza ait levhayı almayan mükellefe uygulanacak ceza hk.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 07.09.1998 SAYI : B.07.0.GEL.0.65/6516-31774 KONU : Yeni alınan ödeme kaydedici cihazı 15 gün içerisinde vergi dairesine kaydettirip ödeme kaydedici cihaza ait levhayı almayan mükellefe uygulanacak ceza hk. DENİZLİ VALİLİĞİ (Defterdarlık : Gelir Müdürlüğüne) İLGİ: 18.06.1998 gün ve B.07.4.DEF.0.20.10/33-3372 sayılı yazınız. İlgi yazınız ekinde alınan, iliniz mükelleflerinden .....'in talebine ilişkin ..... gün ve ..... sayılı özelgenin aşağıdaki açıklama ışığında yeniden değerlendirilmesi gerekmektedir. Bilindiği gibi, Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanunla ilgili olarak yayımlanan 27 Seri No.lu Genel Tebliğin 1. bölümünde gerek mecburiyetlerinin başlaması sebebiyle gerekse mecburiyetleri başlamadan kendi istekleri ile kullanmak üzere ödeme kaydedici cihaz alan mükelleflerin, aldıkları cihazları, alış faturasının düzenlendiği tarihten (fatura tarihi dahil) itibaren onbeş gün içerisinde bağlı bulundukları vergi dairesine bildirerek kayıt ettirip "ödeme kaydedici cihazlara ait levha"yı alacakları açıklanmıştır. 3100 sayılı Kanunun Mükerrer 8/2 . maddesinde, Bakanlığımızca belirlenip açıklanan usul ve esaslara uymayan mükelleflere, Vergi Usul Kanununa bağlı "Usulsüzlük Cezalarına Ait Cetvel"de yer alan birinci derece usulsüzlük cezasının beş katı tutarında ceza kesileceği belirtilmiştir. Anılan madde ile ilgili açıklamaların yeraldığı 20 Seri No.lu Genel Tebliğin 2/d bölümünde mükelleflerce "alınan ödeme kaydedici cihazların süresinde vergi dairesine kayıt ettirilip ödeme kaydedici cihazlara ait levhanın alınmaması ve asılmaması" beş kat birinci derece usulsüzlük cezası kesilmesini gerektiren filler arasında sayılmıştır. Buna göre, mükelleflerin kullanmak üzere aldıkları bütün ödeme kaydedici cihazları vergi dairesine kayıt ettirip ödeme cihazlara ait levhayı almaları zorunlu bulunduğundan adı geçene ödeme kaydedici cihazını 15 gün içerisinde vergi dairesine kaydettirip ödeme kaydedici cihazlara ait levhayı almamaktan dolayı 3100 sayılı Kanunun Mükerrer 8/2. maddesine göre birinci derece usulsüzlük cezasının beş katı tutarında ceza kesilmesi gerekmektedir. Bilgi edinilmesini ve gereğinin buna göre yapılmasını rica ederim. Bakan a. Daire Başkanı

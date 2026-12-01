@@ -1,0 +1,13 @@
+---
+id: 38271
+tarih: "1999-10-18"
+ozelge_no: "B.07.0.GEL.0.65/6518-62/044267"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/ozelge/38271"
+---
+
+# Ödeme kaydedici cihazın, yapılamayacak derecede arızalı olması, ekonomik ömrünü doldurması veya benzeri bir sebeple kullanamaması halinde, yetkili servis elemanından alınacak bir rapora dayanarak vergi dairesine gerekli tespitleri yaptırdıktan sonra mali
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 18.10.1999 SAYI : B.07.0.GEL.0.65/6518-62/044267 KONU: Teknolojik veya ekonomik olarak ömrünü doldurmuş Ö.K.C.'nin mali hafızasının saklanması hk. BALIKESİR VALİLİĞİ (Defterdarlık: Gelir Müdürlüğüne) İLGİ : 08.09.1999 gün ve B.07.4.DEF.0.10.10/1-106.2-154/5746 sayılı yazınız. İlgi yazınıza ekli 6.9.1999 gün ve B.07.4.DEF.0.10.10/1-106.2-154/5712 sayılı özelgede bahsi geçen konu ile ilgili olarak aşağıda açıklandığı şekilde işlem yapılması gerekmektedir. Bilindiği gibi, Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanunda geçen ödeme kaydedici cihazların yapılamayacak derecede arızalı olması, ekonomik ömrünü doldurması veya benzeri sebeplerden birinin mevcudiyeti halinde kullanılamayacağı tabiidir. Buna göre, mükelleflerin sahibi oldukları ödeme kaydedici cihazları, yapılamayacak derecede arızalı olması, teknolojik veya ekonomik ömrünü doldurması veya benzeri bir sebeple kullanamamaları halinde, yetkili servis elemanından alınacak bir rapora dayanarak 50 Seri No.lu Genel Tebliğin A/2-a bölümündeki açıklama çerçevesinde vergi dairesine gerekli tesbitleri yaptırdıktan sonra mali hafızası kendilerinde kalmak şartıyla (parçalarını satmak suretiyle) hurdaya ayırmaları mümkün bulunmaktadır. Ancak faaliyeti devam eden mükelleflerin bir başka ödeme kaydedici cihaz alarak satışlarını bununla belgelendirmeye devam ettirmeleri gerekmektedir. Bu nedenlerle, mükelleflerin, yapılamayacak derecede arızalı olan, teknolojik veya ekonomik ömrünü doldurmuş bulunan veya benzeri bir sebeple kullanılamayacak durumda bulunan ödeme kaydedici cihazlarını yetkili bakım onarım servisinden alınacak bir rapor ve ilgili vergi dairesince 50 Seri No.lu Genel Tebliğin A/2-a bölümündeki açıklamalar çerçevesinde yapılacak tespite dayanarak, mali hafızasını söktürüp saklamak üzere alıkoymak ve diğer parçalarını satmak veya başka bir şekilde değerlendirmek suretiyle hurdaya ayırmaları mümkün bulunmaktadır. Bilgi edinilmesini ve gereğinin buna göre yapılmasını rica ederim. Bakan a. Daire Başkanı

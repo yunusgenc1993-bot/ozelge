@@ -1,0 +1,18 @@
+---
+id: 37677
+tarih: "1997-05-22"
+ozelge_no: "B.07.0.GEL.0.50/5024-17/21257"
+kanun_no: "5422"
+kanun: "KURUMLAR VERGİSİ KANUNU"
+kanun_id: "638"
+ilgili_maddeler:
+  - "Madde 37 Devir"
+  - "Madde 38 Bölünme ve hisse değişimi(*)"
+  - "Madde 39 Devir ve bölünme hallerinde vergilendirme (*)"
+  - "Madde 40 Ödeme Süresi"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/638/ozelge/37677"
+---
+
+# A.Ş.'ne dönüşen limited şirket bünyesinde başlanılan ve halen tamamlanmamış yatırımlar nedeniyle ayrılmış olan finansman fonunun ne şekilde işleme tabi tululacağı hakkında.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 22.05.1997 SAYI : B.07.0.GEL.0.50/5024-17/21257 KONU : A.Ş.'ne dönüşen limited şirket bünyesinde başlanılan ve halen tamamlanmamış yatırımlar nedeniyle ayrılmış olan finansman fonunun ne şekilde işleme tabi tululacağı hk. ........................................ İLGİ: 21.2.1997 tarihli dilekçeniz. Dilekçenizde, teşvik belgesi kapsamında muhtelif yatırımları bulunan şirketinizin ortaklar kurulunda 1997 yılı içinde anonim şirkete dönüştürülmesine karar verildiği bildirilmektedir. Limited şirket bünyesinde başlanılmış ve halen tamamlanmamış yatırımlarının bulunduğu, 1997 ve müteakip dönemlerde yapılacak bu yatırım harcamalarında kullanılmak üzere limited şirketin 1996 yılı safi kurum kazancından finansman fonu ayrılmasının düşünüldüğü belirtilmektedir. Bu durumda ayrılacak, bu finansman fonunun, dönüşüm tarihinden sonra anonim şirket tarafından da kullanılması ve 1997 yılı sonunda bu şirketin kurum kazancına dahil edilmesi istenilmektedir. Kurumlar Vergisi Kanununun 37 nci maddesinde aynen ; "Aşağıda yazılı şartlar dahilinde vaki olan birleşmeler devir hükmündedir. l.Birleşme neticesinde infisah eden kurum ile birleşilen kurumun kanuni veya işmerkezleri Türkiye'de bulunacaktır. 2. Münfesih kurumun devir tarihindeki bilanço değerlerini birleşilen (Devralan) kurum, kül halinde devralacak ve aynen bilançosuna geçirecektir. Kurumların yukarıki şartlar dahilinde şekil değiştirmeleri de devir hükmündedir." denilmektedir. Kanunun 38 inci maddesinde, devirlerde bu maddenin 1 ve 2 numaralı bentlerinde yazılı şartlara uyulduğu takdirde,münfesih kurumun sadece devir tarihine kadar elde ettiği kazançların vergilendirileceği, doğrudan doğruya birleşmeden doğan karların hesaplanmayacağı ve vergilendirilmeyeceği hükme bağlanmıştır. Buna göre, 38 inci maddeye göre, devir tarihine kadar olan kazancın vergilendirilmesi için Kanunun 39 uncu maddesi gereğince bilançosu ve kar ve zarar cetvelinin münfesih kurum tarafından bir beyannameye bağlanması ve bu beyannamenin devir tarihinden itibaren 15 gün içinde vergi dairesine verilmesi gerekmektedir. Bu beyannameye göre tahakkuk eden vergiler ise Kanunun 40 ncı maddesinde belirtilen sürelerde birleşilen kurumdan alınacaktır. Öte yandan şekil değiştiren kurum,hukuki ve ekonomik olarak eski şirketin devamı addolunacağından, limited şirket bünyesinde hesaplanıp vergi matrahından indirilen finansman fonunun anonim şirkete devredilerek mevzuata uygun olarak limited şirket tarafından başlanmış olan ve yatırım indiriminden faydalanması kabul edilmiş bulunan yatırımlann finansmanında kullanılmaya devam edilmesi halinde, limited şirketin anonim şirkete dönüşüm nedeni ile devir tarihine kadar olan kazancın vergilendirilmesi için Kanunun 38 inci maddesi gereğince verilecek beyanname ile beyan edilen kazanca eklenmesine gerek bulunmamaktadır. söz konusu fon, anonim şirketin 1997 hesap dönemine ilişkin olarak verilen beyannamesinde bu döneme ilişkin safi kurum kazancına eklenecektir. Bilgi edinilmesini rica ederim. Bakan a. Genel Müdür Yardımcısı

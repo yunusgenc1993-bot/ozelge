@@ -1,0 +1,13 @@
+---
+id: 38272
+tarih: "1999-10-01"
+ozelge_no: "B.07.0.GEL.0.65/6508-63/41591"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/ozelge/38272"
+---
+
+# ÖKC'da fiş verme limitinin günün koşullarına göre yükseltilmesinin mümkün olmadığı hk.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 01.10.1999 SAYI : B.07.0.GEL.0.65/6508-63/41591 KONU : ÖKC'da fiş verme limitinin günün koşullarına göre yükseltilmesinin mümkün olmadığı hk. ................... İLGİ : 03.09.1999 tarihli dilekçeniz. İlgi dilekçenizde, 1986 yılında satın aldığınız Beko-Casio marka, 3908 ER model ödeme kaydedici cihazınızın, 999.999.- liradan fazla fiş kesemediği belirtilerek, fiş verme limitinin günün koşullarına göre yükseltilmesi talep edilmektedir. Konu hakkında anılan cihazın üreticisi firma tarafından adınıza gönderilen yazıdan, 1985 yılı teknolojisi ile üretilen ve üst modellere geçildiğinden üretimi durdurulmuş olan bahse konu cihazın, tek kalemde 30.000.000.- liraya kadar fiş kesmesinin teknik olarak mümkün olmadığı anlaşılmaktadır. Bilindiği gibi, Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanunla ilgili olarak 26.01.1995 gün ve 22183 sayılı Resmi Gazete'de yayımlanan 50 Seri No.lu Genel Tebliğin (C) bölümünde, özellikle uygulamanın başlangıç yıllarında Bakanlığımızca onaylanan ve halen mükelleflerce kullanılan bazı ödeme kaydedici cihazların, değişen ekonomik şartlardan dolayı belirli bir rakam kapasitesinin üzerindeki satış bedelini fiş üzerinde tek satırda gösteremedikleri, bu cihazları kullanan mükelleflerin, cihazlarının teknik özellikleri gereği tek satırda gösteremedikleri satış bedelini, rakamın büyüklüğüne göre uygun bir şekilde bölmek suretiyle birden fazla satırda gösterebilecekleri ya da ödeme kaydedici cihaza hiç kaydetmeden Vergi Usul Kanununa göre düzenleyecekleri faturalarla belgelendirebilecekleri açıklanmıştır. Buna göre, fiş verme limitinin günün şartlarına göre yükseltilmesinin teknik olarak mümkün olmadığı anlaşılan ödeme kaydedici cihazınızı ekonomik ve teknolojik ömrünü tamamlayıncaya kadar yukarıda açıklandığı şekilde kullanmanız gerekmektedir. Diğer taraftan, bahse konu eski cihazınızı, yetkili servis aracılığı ile gerekli tespitler yapılıp mali hafızası sökülerek saklanmak üzere tarafınıza verildikten sonra, diğer parçalarını satmak suretiyle değerlendirmeniz ve onun yerine günün şartlarına uygun yeni bir ödeme kaydedici cihaz almanız da mümkün bulunmaktadır. Bilgi edinilmesini rica ederim. Bakan a. Daire Başkanı

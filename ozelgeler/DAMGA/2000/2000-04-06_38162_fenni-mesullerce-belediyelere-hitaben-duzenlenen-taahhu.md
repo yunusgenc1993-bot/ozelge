@@ -1,0 +1,13 @@
+---
+id: 38162
+tarih: "2000-04-06"
+ozelge_no: "B.07.0.GEL.0.62/6231-3-53/15409"
+kanun_no: "488"
+kanun: "DAMGA VERGİSİ KANUNU"
+kanun_id: "438"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/438/ozelge/38162"
+---
+
+# Fenni mesullerce belediyelere hitaben düzenlenen taahhütnamelerin, 7269 sayılı Kanun kapsamında deprem bölgesinde bulunan ve depremden etkilenen binaların yeniden inşası, onarımı veya depreme dayanıklı hale getirilmesine ilişkin projenin uygulanması amacı
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 06.04.2000 SAYI : B.07.0.GEL.0.62/6231-3-53/15409 KONU : Deprem bölgesinde Fenni mesullerce belediyelere hitaben düzenlenen taahhütnamelerin, 7269 sayılı Kanun kapsamına göre Damga vergisi ve harç istisnasından yararlanıp yararlanamayacağı hk. ................. BİRLİĞİNE İLGİ : ................. gün ve .................sayılı yazınız. İlgide kayıtlı yazınız ve eklerinin incelenmesinden, deprem bölgesinde bulunan ve depremden etkilenen binaların yeniden inşası ve onarımı veya depreme dayanıklı hale getirilmesine ilişkin projenin uygulanması yönünden, fenni mesuller tarafından ihale makamına verilmek üzere düzenlenen taahhütnamelerin 7269 sayılı Kanunun 42 nci maddesi kapsamında damga vergisi ve harç istisnasından yararlanıp yararlanamayacağı hususunda Bakanlığımızdan görüş talep edildiği anlaşılmıştır. Bilindiği üzere, 7269 sayılı Umumi Hayata Müessir Afetler Dolayısıyla Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun 25.05.1959 tarih ve 10213 sayılı Resmi Gazete ile yayımlanarak yürürlüğe girmiştir. Bu Kanunun 42 nci maddesinde, "Bu kanunun uygulanması dolayısıyla taşınmaz malların alım, satım, ipotek, tapu kadastro işlemleri, yeniden inşa edilecek veya onarılacaklarla ilgili ihale, sözleşme, ruhsatname ve sair işlemler ve bu kanundan faydalanacakların verecekleri beyanname, taahhütname ve yapacakları sözleşmeler her türlü vergi, resim ve harçtan muaftır." hükmüne yer verilmiştir. 7269 sayılı Kanunun 42 nci maddesinin tetkikinden de anlaşıldığı gibi, muafiyet, (istisna) bu kanun kapsamında yapılacak veya onarılacak taşınmaz mallarla ilgili işlemlere ve düzenlenecek kağıtlara ait bulunmaktadır. Bu açıklamalar çerçevesinde, yazınız ekinde yer alan ve fenni mesullerce belediyelere hitaben düzenlenen taahhütnamelerin, 7269 sayılı Kanun kapsamında deprem bölgesinde bulunan ve depremden etkilenen binaların yeniden inşası, onarımı veya depreme dayanıklı hale getirilmesine ilişkin projenin uygulanması amacıyla verildiğinin ilgili belediyece teyid edilmesi koşuluyla damga vergisi ve harç istisnasından yararlanması mümkün bulunmaktadır. Bilgi edinilmesini rica ederim. Bakan a.

@@ -1,0 +1,13 @@
+---
+id: 38291
+tarih: "1997-08-07"
+ozelge_no: "B.07.0.GEL.0.65/6522-72/33245"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/ozelge/38291"
+---
+
+# İşi bırakma sebebiyle söktürülüp saklanan ödeme kaydedici cihaz mali hafızasının, tekrar işe başlanması durumunda, gereken tespitleri yapılıp daha önce sökülmüş bulunduğu aynı sicil numaralı ödeme kaydedici cihaza takıldığında tekrar kullanılması mümkünd
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 07.08.1997 SAYI : B.07.0.GEL.0.65/6522-72/33245 KONU : İşi bırakan mükellefin yeniden işe başlaması halinde söktürdüğü Ö.K.C. mali hafızasını kullanıp kullanamayacağı hk. ........ İLGİ : 24.07.1997 tarihli dilekçeniz. Dilekçenizde işi bırakmanız sebebiyle söktürüp uhdenizde saklamakta olduğunuz ödeme kaydedici cihaz mali hafızasını tekrar işe başlamanız halinde aynı cihaza taktırıp taktıramayacağınız sorulmaktadır. Bilindiği gibi, Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanunla ilgili 50 Seri No.lu Genel Tebliğin A/2-b bölümünde, kullandıkları ödeme kaydedici cihazları satmak isteyen mükelleflerin, vergi dairesince yapılan tespiti müteakip yetkili servise müracaatla, cihaz bünyesindeki eski mali hafızayı söktürüp bunun yerine cihazla aynı sicil numarasına sahip yeni bir mali hafıza taktıracakları, sökülen hafıza ünitesini ise saklamak üzere alıkoyacakları açıklanmıştır. Bahse konu mali hafıza değişimi, mükelleflerin satmak istedikleri cihazlarının bünyelerinde yeralan ve kendilerine ait olan genel hasılat ve katma değer vergisi tahsilatı gibi silinemez mali bilgilerin kayıtlı bulunduğu mali hafıza ünitesini, Vergi Usul Kanununun defter ve belgelerin muhafaza ve ibraz mecburiyetine ilişkin hükmünün de gereği olarak bir başkasına vermeme ve kendi uhdelerinde saklama işlemidir. Mali hafıza değişimi, mükelleflerin, işi bırakma, ödeme kaydedici cihaz kullanma mecburiyetinin dışına çıkarılma veya ihtiyacından fazla cihaza sahip bulunma gibi nedenlerle kullandıkları cihazları bir başka mükellefe satmaları halinde söz konusu olmaktadır. Bu nedenlerle, 1996 yılında faaliyetinize son vermeniz sebebiyle söktürüp uhdenizde saklamakta olduğunuz ödeme kaydedici cihaz mali hafızasını, tekrar işe başlamanız halinde, gereken tespitleri yaptırdıktan sonra daha önce sökülmüş bulunduğu aynı sicil numaralı ödeme kaydedici cihaza taktırmak suretiyle kullanmanız mümkün bulunmaktadır. Bilgi edinilmesini rica ederim. Bakan a. Daire Başkanı
