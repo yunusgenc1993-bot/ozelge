@@ -1,18 +1,35 @@
 # Özelge Arşivi
 
-Açık kaynaklardan (Gelir İdaresi Başkanlığı özelge sistemi ve diğer kamuya açık vergi mevzuatı kaynaklarından) derlenen özelge arşivi.
+Gelir İdaresi Başkanlığı (`gib.gov.tr`) mevzuat portalındaki kamuya açık özelgelerin (mukteza) Markdown arşivi.
 
 ## Klasör Yapısı
 
 ```text
 ozelge/
-├── README.md        # Depo açıklaması
-├── indeks.csv       # Özelge özet ve indeks tablosu
-└── ozelgeler/       # Kanunlara veya konulara göre ayrılmış .md özelge dosyaları
+├── README.md
+├── indeks.csv                         # Tüm özelgelerin hızlı arama indeksi
+├── scripts/
+│   └── sync_ozelge.py                 # Doğrudan GİB'den özelge çeken bağımsız Python scripti
+├── .github/workflows/
+│   └── sync-ozelge.yml                # Her gün TSİ 09:00'da yeni özelgeleri otomatik ekler
+├── .agent/rules/
+│   └── ozelge-kaynak.md               # Yapay zekâ asistanı için depo kullanım kuralı
+└── ozelgeler/
+    └── <KANUN>/
+        └── <YIL>/
+            └── YYYY-AA-GG_<id>_<kisa-baslik>.md
 ```
 
-## Dosya Formatı
+## Kullanım
 
-Her özelge dosyası `ozelgeler/<KANUN>/` altında şu adlandırma ile saklanabilir:
+### Sadece yeni eklenen özelgeleri çekip GitHub'a göndermek
+```powershell
+uv run python scripts/sync_ozelge.py --mode incremental --commit --push
+```
 
-`YYYY-AA-GG_<ozelge-no>_<kisa-baslik>.md`
+### Tüm arşivi (18.434+ özelge) kaldığı yerden devam ederek ve her 1.000 özelgede bir push ederek çekmek
+```powershell
+uv run python scripts/sync_ozelge.py --mode full --push-every 1000 --commit --push
+```
+
+> **Not:** Bu projede harici MCP sunucuları (Mahsum Aktaş `gib-ozelge` ve Yargı PRO) devre dışıdır. Tüm veriler doğrudan `gib.gov.tr` üzerinden standart Python kütüphanesi ile alınır.

@@ -2,8 +2,9 @@
 id: 39150
 tarih: "2026-10-21"
 ozelge_no: "97895701-140.04.01[2026/216]-1429704"
+kanun_no: "492"
 kanun: "HARÇLAR KANUNU"
-kanun_id: 439
+kanun_id: "439"
 ilgili_maddeler:
   - "Madde 123 Özel kanunlardaki hükümler"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/439/ozelge/39150"

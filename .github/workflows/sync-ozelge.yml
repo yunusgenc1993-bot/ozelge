@@ -1,0 +1,63 @@
+name: GİB Güncel Özelge Senkronizasyonu
+
+on:
+  schedule:
+    # Her gün TSİ 09:00 (UTC 06:00) yeni eklenen özelgeleri kontrol eder
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Çalışma modu (incremental: sadece yeniler, full: eksik tüm özelgeler)"
+        required: false
+        default: "incremental"
+        type: choice
+        options:
+          - incremental
+          - full
+      max_pages:
+        description: "Maksimum sayfa sayısı (0 = sınırsız, her sayfa 50 özelge)"
+        required: false
+        default: "0"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gib-ozelge-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Güncel özelgeleri GİB portalından çek
+        env:
+          SYNC_MODE: ${{ inputs.mode || 'incremental' }}
+          MAX_PAGES: ${{ inputs.max_pages || '0' }}
+        run: |
+          python3 scripts/sync_ozelge.py --mode "$SYNC_MODE" --max-pages "$MAX_PAGES" --delay 0.35
+
+      - name: Yeni özelgeleri commit et ve gönder
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain ozelgeler indeks.csv)" ]; then
+            COUNT=$(wc -l < indeks.csv)
+            TOTAL=$((COUNT - 1))
+            git add ozelgeler indeks.csv
+            git commit -m "Otomatik GİB özelge güncellemesi (toplam ${TOTAL} özelge)"
+            git push origin main
+          else
+            echo "Yeni özelge bulunmadı."
+          fi

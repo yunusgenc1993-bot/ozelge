@@ -2,8 +2,9 @@
 id: 39136
 tarih: "2026-10-21"
 ozelge_no: "E-97895701-175.02[2025/7.1-11]-1427683"
+kanun_no: "2464"
 kanun: "BELEDİYE GELİRLERİ KANUNU"
-kanun_id: 449
+kanun_id: "449"
 ilgili_maddeler:
   - "Madde 12 İlan ve Reklam Vergisi Konu:"
   - "Madde 13 Mükellef ve Sorumlu"

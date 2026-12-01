@@ -2,8 +2,9 @@
 id: 39148
 tarih: "2026-11-04"
 ozelge_no: "E-98622691-105[Konaklama Vergisi/2026]-86971"
+kanun_no: "6802"
 kanun: "GİDER VERGİLERİ KANUNU"
-kanun_id: 445
+kanun_id: "445"
 ilgili_maddeler:
   - "MADDE 34 Konaklama vergisi (7194 sayılı kanunun 9 uncu maddesiyle değişen madde; Yürürlük: 01.01.2023 (4))"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/445/ozelge/39148"

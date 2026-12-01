@@ -2,8 +2,9 @@
 id: 39127
 tarih: "2026-09-17"
 ozelge_no: "E-62030549-120[37-2024]-1235968"
+kanun_no: "193"
 kanun: "GELİR VERGİSİ KANUNU"
-kanun_id: 433
+kanun_id: "433"
 ilgili_maddeler:
   - "Mükerrer Madde 20/B Sosyal içerik üreticiliği, internet ve benzeri elektronik ortamlar üzerinden sunulan hizmetler ile mobil cihazlar için uygulama geliştiriciliğinde kazanç istisnası (1/1/2024 itibaren elde edilen kazançlara uygulanmak üzere 28/12/2023)"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/433/ozelge/39127"

@@ -2,10 +2,11 @@
 id: 39129
 tarih: "2026-11-10"
 ozelge_no: "E-62030549-120-1549956"
+kanun_no: "193"
 kanun: "GELİR VERGİSİ KANUNU"
-kanun_id: 433
+kanun_id: "433"
 ilgili_maddeler:
-  - "Geçici Madde 67 (5281 sayılı Kanunun 30 uncu maddesiyle 01.01.2006 tarihinden itibaren elde edilen gelirlere uygulanmak üzere  eklenen geçici madde. Yürürlük; 01.01.2006)"
+  - "Geçici Madde 67 (5281 sayılı Kanunun 30 uncu maddesiyle 01.01.2006 tarihinden itibaren elde edilen gelirlere uygulanmak üzere eklenen geçici madde. Yürürlük; 01.01.2006)"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/433/ozelge/39129"
 ---
 
