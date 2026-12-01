@@ -1,0 +1,15 @@
+---
+id: 24985
+tarih: "2000-09-08"
+ozelge_no: "B.07.0.GEL.0.28/2803-5-805/41932"
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+ilgili_maddeler:
+  - "Madde 5 Vergi Mahremiyeti"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/ozelge/24985"
+---
+
+# Vergi mahremiyetini ilgilendiren konular bilgi verilip verilemeyeceği hk.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH: 08.09.2000 SAYI: B.07.0.GEL.0.28/2803-5-805/41932 KONU: Vergi mahremiyetini ilgilendiren konular hakkında bilgi verilip verilemeyeceği hk. ..................... VALİLİĞİ (Defterdarlık: Usul Gelir Müdürlüğüne) İLGİ: ..................... gün ve..................... sayılı yazınız. İlgide kayıtlı yazınız ile eklerinin incelenmesinden; iliniz ... Vergi Dairesi mükelleflerinden .... hakkında, ..... Anonim Şirketinin, 23.05.2000 tarih ve 24057 sayılı Resmi Gazetede yayımlanan 7 seri no.lu Gümrük Genel tebliğinin b bendine dayanarak, mükellefin kesinleşmiş herhangi bir cezası bulunup bulunmadığını ihtiva eden bir belge istediği, anılan vergi dairesince, istenilen bu bilginin VUK'un 5. Maddesine göre vergi mahremiyetine girdiği düşünüldüğünden bilgi verilip verilmemekte tereddüt hasıl olduğu belirtilerek Bakanlığımız görüşünün bildirilmesinin talep edildiği anlaşılmaktadır. Bilindiği üzere, 213 sayılı VUK'un 5. Maddesi vergi mahremiyeti ile ilgili olup bu maddenin 4369 sayılı Kanunla eklenen 4. Fıkrasında ise "... Ayrıca kamu görevlilerince yapılan adli ve idari soruşturmalarla ilgili olarak talep edilen bilgi ve belgeler verilebilir. Sahte veya muhteviyatı itibariyle yanıltıcı belge düzenledikleri veya kullandıkları vergi inceleme raporuyla tespit olunanların kanunla kurulmuş mesleki kuruluşlara ve 3568 sayılı kanunla kurulan birlik ve meslek odalarına bildirilmesi vergi mahremiyetini ihlal sayılmaz. Bu takdirde kendilerine bilgi verilen kişi ve kurumlar da bu maddede yazılı yasaklara uymak zorundadırlar." hükmü yer almaktadır. Bu fıkra hükmüne göre, kendi kanunlarının uygulanması ile ilgili olmak üzere idari ve adli soruşturma yapan kamu görevlilerince istenen bilgiler verilebilecektir. Bu şekilde kendilerine bilgi verilen kişiler de mahremiyet kapsamına girdiklerinden öğrendikleri bilgileri ifşa edemeyeceklerdir. Yukarıda yapılan açıklamalar uyarınca, .... Anonim Şirketinin mükellefe ait kesinleşmiş herhangi bir cezası bulunup bulunmadığına ilişkin bilgi içeren belge istemesi, kamu görevlilerince yapılacak adli ve idari soruşturmalarla ilgili olarak talep edilen bilgi ve belgeler kapsamında değerlendirilemeyeceğin .... Anonim şirketinin, istediği belgenin verilmesi Bakanlığımızca uygun bulunmamıştır. Öte yandan; mükelleflerin razılarına dayalı olarak, kendilerine ait bilgileri, vergi dairelerinden istemeleri ve bu bilginin yine kendilerine verilmesi durumlarında vergi mahremiyetinden söz edilemeyeceği tabiidir. Bu nedenle, ... mükellefin bizzat kendisinin, kesinleşmiş herhangi bir cezası bulunup bulunmadığına ilişkin belge istemesi halinde, konunun Vergi Usul Kanununun 5 inci maddesine göre vergi mahremiyetine girmeyeceği sonucuna varılmıştır. Bilgi edinilmesini ve gereğini rica ederim. Bakan a.
