@@ -1,0 +1,43 @@
+---
+id: 26541
+tarih: "2014-07-21"
+ozelge_no: "77058783-105[2013/57]-182"
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+ilgili_maddeler:
+  - "Mükerrer Madde 257 Yetki"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/ozelge/26541"
+---
+
+# Mükellefin kendi adına kestiği faturaların ba-bs formuna dahil etme zorunluluğunun bulunup bulunmadığı hk.
+
+T.C. GELİR İDARESİ BAŞKANLIĞI ANTALYA VERGİ DAİRESİ BAŞKANLIĞI (Mükellef Hizmetleri Usul Grup Müdürlüğü)
+
+Sayı : 77058783-105[2013/57]-182 21/07/2014
+
+Konu : Mükellefin kendi adına kestiği faturaların ba-bs formuna dahil etme zorunluluğunun bulunup bulunmadığı.
+
+İlgide kayıtlı özelge talep formunuzun incelenmesinden, ...... Vergi Dairesi Müdürlüğünün mükellefi olduğunuz, seyahat acentası ve otel işletmesi olarak faaliyetinizi sürdürdüğünüz, seyahat acentası olarak kendi bünyenizdeki otellere gönderdiğiniz müşterileriniz ile ilgili otellerinizin size fatura kestiği, bu durumda kendi kendinize kesilen faturaları ba ve bs formlarında bildirme zorunluluğunuz olup olmadığı hakkında görüş talep ettiğiniz anlaşılmaktadır.
+
+213 sayılı Vergi Usul Kanununun 229 uncu maddesinde fatura, satılan emtia veya yapılan iş karşılığında müşterinin borçlandığı meblağı göstermek üzere emtiayı satan veya işi yapan tüccar tarafından müşteriye verilen ticari vesika olarak tanımlanmıştır.
+
+Anılan Kanunun 232 nci maddesinde ise, birinci ve ikinci sınıf tüccarların, kazancı basit usulde tespit edilenlerle defter tutmak mecburiyetinde olan çiftçilerin; birinci ve ikinci sınıf tüccarlara, serbest meslek erbabına, kazançları basit usulde tespit olunan tüccarlara, defter tutmak mecburiyetinde olan çiftçilere ve vergiden muaf esnafa sattıkları emtia veya yaptıkları işler için fatura vermek ve bunların da fatura istemek ve almak mecburiyetinde oldukları hükme bağlanmıştır.
+
+Bu itibarla, seyahat acentesi olarak kendi bünyenizdeki otellere gönderilen müşteriler için fatura düzenlenmesine gerek bulunmamaktadır.
+
+Yine, Vergi Usul Kanununun 148, 149 ve mükerrer 257 nci maddelerinin verdiği yetkiye dayanılarak, 350 Sıra No.lu Vergi Usul Kanunu Genel Tebliğiyle bilanço esasına göre defter tutan mükelleflerin belirli bir haddi aşan mal ve hizmet alımlarını "Mal ve Hizmet Alımlarına İlişkin Bildirim Formu (Form Ba)" ile; mal ve hizmet satışlarını ise "Mal ve Hizmet Satışlarına İlişkin Bildirim Formu (Form Bs) ile bildirmeleri hususunda yükümlülük getirilmiş, 362, 381 ve 396 Sıra No.lu Vergi Usul Kanunu Genel Tebliğleriyle de bu yükümlülüğe ilişkin açıklamalar yapılmıştır.
+
+396 Sıra No.lu Vergi Usul Kanunu Genel Tebliğinde söz konusu yükümlülüğün 2010 yılı ve müteakip yılların aylık dönemlerinde yerine getirilmesinde uygulanacak usul ve esaslar ile bildirim hadleri açıklanmış olup, bir kişi veya kurumdan katma değer vergisi hariç 5.000 TL ve üzerindeki mal ve/veya hizmet alışları, "Mal ve Hizmet Alımlarına İlişkin Bildirim Formu (FormBa)" ile; bir kişi veya kuruma katma değer vergisi hariç 5.000 TL ve üzerindeki mal ve/veya hizmet satışları ise "Mal ve Hizmet Satışlarına İlişkin Bildirim Formu (Form Bs)" nun Tablo II alanında bildirilecektir.
+
+Söz konusu tebliğin 1.2.1 bölümünde "Bildirim mecburiyeti bulunan mükelleflerce, belirlenen hadler çerçevesinde yapılan her türlü mal ve/veya hizmet alış ve satışları, bunlara ilişkin belgenin türüne (Fatura, irsaliyeli fatura, serbest meslek makbuzu, müstahsil makbuzu,gider pusulası, akaryakıt pompalarına bağlı ödeme kaydedici cihaz fişi, sigorta komisyon gider belgesi ve yolcu bileti gibi) bakılmaksızın Ba-Bs bildirim formlarına dahil edilecektir." açıklaması yer almaktadır.
+
+Bu açıklamalar çerçevesinde, seyahat acentesi olarak kendi bünyenizdeki otellere gönderilen müşteriler için fatura düzenlenmesine gerek bulunmamakta olup, şirketiniz adına veya şirketinizce düzenlenen 5.000 TL ve üzeri her türlü belgenin 396 Sıra No.lu Vergi Usul Kanunu Genel Tebliğinde belirtilen usul ve esaslara göre Form Ba ve Form Bs bildirimine dahil edilmesi gerekmektedir.
+
+Bilgi edinilmesini rica ederim.
+
+(*) Bu Özelge 213 sayılı Vergi Usul Kanununun 413.maddesine dayanılarak verilmiştir.
+
+(**) İnceleme, yargı ya da uzlaşmada olduğu halde bu konuya ilişkin olarak yanlış bilgi verilmiş ise bu özelge geçersizdir.
+
+(***) Talebiniz üzerine tayin edilmiş olan bu özelgeye uygun işlem yapmanız hâlinde, bu fiilleriniz dolayısıyla vergi tarh edilmesi icap ederse, tarafınıza vergi cezası kesilmeyecek ve tarh edilen vergi için gecikme faizi hesaplanmayacaktır.

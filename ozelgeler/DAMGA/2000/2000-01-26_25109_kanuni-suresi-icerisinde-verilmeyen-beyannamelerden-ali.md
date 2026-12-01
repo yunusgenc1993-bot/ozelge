@@ -1,0 +1,18 @@
+---
+id: 25109
+tarih: "2000-01-26"
+ozelge_no: "B.07.0.GEL.0.63/6383-205/3299"
+kanun_no: "488"
+kanun: "DAMGA VERGİSİ KANUNU"
+kanun_id: "438"
+ilgili_maddeler:
+  - "Madde 112 Özel Ödeme Zamanları"
+  - "Madde 37 Ödeme zamanı ve önce ödeme:"
+  - "Madde 51 Gecikme Zammı, Nispet ve Hesabı:"
+  - "Madde 54 Cebren tahsil ve şekilleri:"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/438/ozelge/25109"
+---
+
+# Kanuni süresi içerisinde verilmeyen beyannamelerden alınacak eğitime katkı payı hk.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 26.01.2000 SAYI : B.07.0.GEL.0.63/6383-205/3299 KONU : Kanuni süresi içerisinde verilmeyen beyannamelerden alınacak eğitime katkı payı hk. BURSA VALİLİĞİNE (Defterdarlık : Vasıtalı Vergiler Gelir Müdürlüğü) İLGİ : 17.06.1999 gün ve B.07.0.4.DEF.0.16.12/GELÖZG:361-99-3/4769 sayılı yazınız. İlgide kayıtlı yazınız ekinde alınan ve ..... Belediye Başkanlığına hitaben yazılan ..... gün ve ..... sayılı muktezanızda, kanuni süresi içerisinde verilmeyen beyannamelerden alınacak eğitime katkı payının, Vergi Usul Kanununun 112. maddesi hükümleri gözönüne alınarak gecikme faizli işlem yapılması gerektiği belirtilmiştir. Bilindiği gibi, 4306 sayılı Kanunun Geçici 1. maddesinin (A) fıkrasının 13 numaralı bendinde, eğitime katkı payının tarh, tahakkuk ve tahsilinde, ilgili mevzuat hükümleri ile 213 sayılı Vergi Usul Kanunu ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerinin uygulanacağı hükme bağlanmıştır. Buna göre, eğitime katkı payının tarh, tahakkuk ve tahsilinde aşağıda açıklanan esaslar doğrultusunda işlem yapılması gerekir. 1- Beyannamelerin verilmesi sırasında alınacak eğitime katkı payında bu alacağı doğuran olay, beyanname verilmesine bağlanmış bulunmaktadır. İster kanuni süresinde olsun ister kanuni süresinden sonra verilmiş olsun, verilen beyannameler için sadece eğitime katkı payı tutarı hesaplanıp tahsil edilecektir. Ancak, beyanname verilmesi gerektiği halde hiç beyanname vermeyen mükellefler hakkında vergisel işlemler yürütülürken eğitime katkı payı için herhangi bir işlem yapılmayacaktır. Kanuni süresinden sonra gerek kendiliğinden gerekse pişmanlık talebiyle verilen beyannameler için sadece eğitime katkı payı alınacaktır. Bu beyannameler için hesaplanacak eğitime katkı payı tutarına vergi cezası kesilmeyecek, gecikme faizi ve pişmanlık zammı hesap edilmeyecektir. 2- Beyannamelerin verilmesi sırasında tahakkuk ettirilerek, ödenmesi gerektiği halde ödenmeyen veya eksik ödenen eğitime katkı paylarının mükelleflerden 6183 Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre gecikme zammı ile birlikte tahsil edilmesi icabeder. 3- 4306 sayılı Kanunda ve 1 Seri No.lu Eğitime Katkı Payı Genel Tebliğinde, beyanname verilmekle birlikte tahakkuku eksik yapılan veya tapu işlemleri sırasında hiç ödenmeyen ya da eksik ödenen eğitime katkı paylarının ödeme zamanına ilişkin özel bir hüküm yer almadığından, bu payların tahsiline, mükelleflere, 6183 sayılı Kanunun 37. maddesine göre 1 aylık ödeme süresi verilmek suretiyle başlanılması, bu sürede ödenmeyen eğitime katkı paylarının anılan kanunun 51. maddesine göre hesaplanacak gecikme zammı ile birlikte aynı kanunun 54 ve müteakip maddelerine göre takip ve tahsil edilmesi gerekmektedir. 4- Beyanname verilmemesi nedeniyle takdir komisyonlarına intikal edip, takdir komisyonu kararlarına göre yapılacak tarhiyatlar sırasında da eğitime katkı payı için herhangi bir tarh ve tahakkuk işlemi yapılmayacaktır. 5- Eğitime katkı payı bir defada tahsil edilecek taksitlendirme yapılmayacaktır. Bilgi edinilmesini, gereğinin ona göre yapılarak sözkonusu muktezanızın yazımız esaslarına göre yeniden düzenlenerek sonucundan bilgi verilmesini rica ederim. Bakan a.
