@@ -1,0 +1,19 @@
+---
+id: 22267
+tarih: "1997-05-28"
+ozelge_no: "B.07.0.GEL.0.53-5320-237/22127"
+kanun_no: "5422"
+kanun: "KURUMLAR VERGİSİ KANUNU"
+kanun_id: "638"
+ilgili_maddeler:
+  - "Madde 37 Ticari Kazancın Tarifi"
+  - "Madde 20 Teslim ve Hizmet İşlemlerinde Matrah"
+  - "Madde 27 Emsal Bedeli ve Emsal Ücreti"
+  - "Madde 1 Mevzu"
+  - "Madde 13 Safi Kurum Kazancı"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/638/ozelge/22267"
+---
+
+# Özel okul ve dersanelerin ilan ettiği öğrenim ücretlerinden daha düşük bedelle öğrenci okutmaları halinde gelir, kurumlar ve katma değer vergisi uygulaması bakımından esas alınacak bedelin, bu hizmetin karşılığını teşkil eden gerçek bedel olması hakkında.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH: 28.05.1997 SAYI : B.07.0.GEL.0.53-5320-237/22127 KONU : Özel okul işletmeciliği yapan şirketin ilan edilen okul ücretlerinden daha düşük bedelle hizmet vermesi halinde, K.V. ve K.D.V. uygulaması açısından hangi bedelin esas alınacağı hk. ZONGULDAK VALİLİĞİNE (Defterdarlık:Gelir Müdürlüğü) İliniz ..... mükelleflerinden ..... A.Ş. tarafından Bakanlığımıza intikal ettirilen 14.04.1997 tarih ve 551/171 sayılı dilekçenin bir örneği ilişikte gönderilmiştir. Söz konusu dilekçede 625 sayılı Özel Eğitim Kurumları Kanununa göre özel okul işletmeciliği yaptıkları belirtilerek, dönem başında mahalli veya genel yayın organlarıyla ilan edilen öğrenim ücretlerinden daha düşük bedelle hizmet vermeleri halinde gelir, kurumlar ve katma değer vergisi uygulaması bakımından hangi bedelin esas alınacağı konusundaki Bakanlığımız görüşü sorulmaktadır. Bilindiği üzere, Kurumlar Vergisi Kanununun 13. maddesinde, kurumlar vergisinin; Kanunun 1. maddesinde yazılı mükelleflerin bir hesap dönemi içinde elde ettikleri safi kurum kazancının tespitinde Gelir Vergisi Kanununun ticari kazanç hakkındaki hükümlerinin uygulanacağı, 193 sayılı Gelir Vergisi Kanununun 37. maddesinin birinci fıkrasında da her türlü ticari ve sınai faaliyetten doğan kazançların ticari kazanç olduğu hükme bağlanmıştır. Diğer taraftan, ticari kazancın gerçek usulde tespitinde, elde edilen hasılat ve yapılan giderler gerçek tutarları ile dikkate alınır. En basit tanımı ile mal veya hizmetin gerçek tutarı, piyasa koşulları altında birbirinden bağımsız alıcı ve satıcı arasında ticari ve teknik icaplara uygun olarak anlaşılan tutarı ifade etmektedir. Bu tutarın bir mesleki kuruluş veya yetkili kurum tarafından belirlenen ücret tarifesine göre düşüklük göstermesi mümkün olup ticari kazancın tespitinde gerçek mal ve hizmet bedelinin dikkate alınması gerekir. Ancak bu bedelin emsaline göre açık bir düşüklük göstermemesi gerekeceği tabiidir. Öte yandan, 3065 sayılı Katma Değer Vergisi Kanununun 20/1. maddesine göre teslim ve hizmet işlemlerinde matrah bu işlemlerin karşılığını teşkil eden bedeldir. Ayrıca, anılan Kanunun 27/2. maddesi ile bedelin emsal bedeline göre açık bir şekilde düşük olduğu ve bu düşüklüğün mükellefçe haklı bir sebeple açıklanmadığı hallerde de matrah olarak emsal bedel veya emsal ücretinin esas alınacağı hükme bağlanmıştır. Yukarıdaki açıklamalar çerçevesinde, 625 sayılı Kanuna göre işletilen özel okul ve dersanelerin ilan ettiği öğrenim ücretlerinden daha düşük bedelle öğrenci okutmaları halinde gelir, kurumlar ve katma değer vergisi uygulaması bakımından esas alınacak bedel bu hizmetin karşılığını teşkil eden gerçek bedeldir. Ancak, kayıtlara intikal ettirilen bedelin emsaline göre açık bir şekilde düşük olması ve bu düşüklüğün nedeninin ekonomik ve teknik icaplara uygun olarak açıklanamaması halinde, Milli Eğitim Bakanlığınca ilan edilen öğrenim ücretleri de dikkate alınarak yapılacak inceleme sonucunda elde edilecek verilere göre gerekirse mükellef kurum adına ilave tarhiyat yapılacaktır. Bilgi edinilmesi ile durumun dilekçesine cevaben adı geçene de duyurulmasını rica ederim. Bakan a. Daire Başkanı
