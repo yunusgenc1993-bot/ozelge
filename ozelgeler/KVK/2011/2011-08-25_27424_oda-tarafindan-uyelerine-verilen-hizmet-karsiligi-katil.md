@@ -1,0 +1,40 @@
+---
+id: 27424
+tarih: "2011-08-25"
+ozelge_no: "B.07.1.GİB.4.48.15.01-48.15.01/15-86"
+kanun_no: "5520"
+kanun: "KURUMLAR VERGİSİ KANUNU"
+kanun_id: "435"
+ilgili_maddeler:
+  - "Madde 1 Verginin konusu"
+  - "Madde 2 Mükellefler"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/435/ozelge/27424"
+---
+
+# Oda tarafından üyelerine verilen hizmet karşılığı katılım payı adı altında toplanan paralar nedeniyle iktisadi işletme oluşur mu?
+
+T.C. GELİR İDARESİ BAŞKANLIĞI MUĞLA VERGİ DAİRESİ BAŞKANLIĞI Mükellef Hizmetleri Grup Müdürlüğü
+
+Sayı : B.07.1.GİB.4.48.15.01-48.15.01/15-86 25/08/2011
+
+Konu : Kurumlar vergisi muafiyeti hakkında
+
+İlgide kayıtlı özelge talep formunuzda, Odanız tarafından üyelerinizin mesleki bilgilerini artırmak amacıyla yapılacak meslek içi eğitimlere katılan üyelerden kar amacı gütmeksizin katılım payı adı altında alacağınız ücretin kurumlar vergisinden muaf olup olmayacağı konusunda Başkanlığımızdan görüş verilmesi istenilmektedir.
+
+Kurumlar Vergisi Kanununun 1/1-ç maddesi ile dernek veya vakıflara ait iktisadi işletmeler vergi mükellefiyeti kapsamına alınmış olup, aynı Kanunun 2/5 inci maddesinde de dernek veya vakıflara ait veya bağlı olup faaliyetleri devamlı bulunan sermaye şirketi ve kooperatif statüsünde bulunmayan ticari, sınai ve zirai işletmelerin iktisadi işletme olduğu; 2/6 ncı maddesinde ise dernek veya vakıflara ait iktisadi işletmelerin kazanç amacı gütmemeleri, faaliyetlerinin kanunla verilmiş görevler arasında bulunması, tüzel kişiliklerinin olmaması, bağımsız muhasebelerinin ve kendilerine ayrılmış sermayelerinin veya iş yerlerinin bulunmamasının mükellefiyetlerini etkilemeyeceği; mal veya hizmet bedelinin sadece maliyeti karşılayacak kadar olması, kâr edilmemesi veya kârın kuruluş amaçlarına tahsis edilmesinin bunların iktisadi niteliğini değiştirmeyeceği hüküm altına alınmıştır
+
+Dernekler, tüzel kişilikleri itibariyle kurumlar vergisi mükellefi olmamakla birlikte, dernek tüzel kişiliğine bağlı iktisadi işletme oluşturacak ticari, sınai ve zirai faaliyetlerin kurumlar vergisine tabi tutulması gerekecektir.
+
+3/4/2007 tarihli ve 26482 sayılı Resmi Gazete'de yayımlanan 1 seri No.lu Kurumlar Vergisi Genel Tebliğinin "Dernek veya vakıflara ait iktisadi işletmeler" başlıklı (2.4) bölümünde iktisadi işletmenin tanımı içinde yer alan ve devamlı olarak yapılan ticari, sınai veya zirai faaliyetten söz edebilmek için bu işletmenin tedavül ekonomisine katılması, başka bir ifadeyle işletmede üretilen veya alınan malların veya verilen hizmetin bir bedel karşılığı satılmış olması gerektiği, aksi halde diğer unsurlar var olsa dahi bir iktisadi işletmenin varlığından söz edilemeyeceği ifade edilmiştir.
+
+İktisadi işletmenin belirgin özellikleri; bağlılık, devamlılık ve faaliyetin ticari, sınai veya zirai bir mahiyet arz etmesidir. Diğer bir anlatımla iktisadi işletmenin unsurları, ticari faaliyetin de temel özelliklerinden olan, bir organizasyona bağlı olarak piyasa ekonomisi içerisinde bedel karşılığı mal alım-satımı, imalatı ya da hizmet ifaları gibi faaliyetlerdir. Kanun, bu gibi halleri tek tek saymak yerine, dernek ya da vakıf tarafından piyasa ekonomisi içerisinde icra edilen tüm iktisadi faaliyetleri kapsama almıştır.
+
+Buna göre, dernek ve vakıf olmamakla birlikte vergi uygulamaları açısından dernek ve vakıf statüsünde bulunan Odanızın, söz konusu kurs hizmetini kar amacı gütmeden, katılım payı adı altında dahi olsa bir bedel karşılığı vermesi nedeniyle Odanıza bağlı iktisadi işletme oluşacağından, bu iktisadi işletme nezdinde kurumlar vergisi mükellefiyeti tesis edilmesi gerekmektedir.
+
+Bilgi edinilmesini rica ederim.
+
+(*) Bu Özelge 213 sayılı Vergi Usul Kanununun 413.maddesine dayanılarak verilmiştir.
+
+(**) İnceleme, yargı ya da uzlaşmada olduğu halde bu konuya ilişkin olarak yanlış bilgi verilmiş ise bu özelge geçersizdir.
+
+(***) Talebiniz üzerine tayin edilmiş olan bu özelgeye uygun işlem yapmanız hâlinde, bu fiilleriniz dolayısıyla vergi tarh edilmesi icap ederse, tarafınıza vergi cezası kesilmeyecek ve tarh edilen vergi için gecikme faizi hesaplanmayacaktır.

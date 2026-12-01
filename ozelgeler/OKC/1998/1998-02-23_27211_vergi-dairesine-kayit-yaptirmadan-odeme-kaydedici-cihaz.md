@@ -1,0 +1,17 @@
+---
+id: 27211
+tarih: "1998-02-23"
+ozelge_no: "B.07.0.GEL.0.65/6516-305/006083"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+ilgili_maddeler:
+  - "Madde 353"
+  - "Madde 4 Satış ve Onarım"
+  - "Mükerrer Madde 8 Ceza ve Sorumluluk"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/ozelge/27211"
+---
+
+# Vergi dairesine kayıt yaptırmadan ödeme kaydedici cihaz kullanılması halinde mükellefiyet grubu dikkate alınarak beş kat birinci derecede usulsüzlük cezası kesilmesi gerekmektedir.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü TARİH : 23.02.1998 SAYI : B.07.0.GEL.0.65/6516-305/006083 KONU : Ödeme kaydedici cihazın vergi dairesine kayıt ettirilmeden kullanılıp, fiş kesilmesi halinde ne gibi işlem yapılacağı hk. MALATYA VALİLİĞİ (Defterdarlık : Gelir Müdürlüğüne) İLGİ : 25.09.1997 gün ve B.07.4.DEF.0.44.10.1750-801/5967 sayılı yazınız. İlgi yazınız ve eklerinden iliniz ..... Vergi Dairesi mükelleflerinden .....'ın 20.06.1997 tarihinde yaptığı bir satışla ilgili olarak belge düzenlemediği, ayrıca daha sonra aldığı ödeme kaydedici cihazı vergi dairesine kayıt ettirmeden kullandığı anlaşılmaktadır. Bilindiği üzere, 213 sayılı Vergi Usul Kanununun 353. maddesinin 2 numaralı bendinde, perakende satış fişi, ödeme kaydedici cihazla verilen fiş, giriş ve yolcu taşıma bileti, sevk irsaliyesi, taşıma irsaliyesi, yolcu listesi, günlük müşteri listesi ile Maliye Bakanlığınca düzenlenme zorunluluğu getirilen belgelerin, düzenlenmediğinin, kullanılmadığının, bulundurulmadığının, düzenlenen belgelerin aslı ile örneğinde farklı meblağlara yer verildiğinin veya gerçeğe aykırı olarak düzenlendiğinin tespiti halinde, her bir belge için 5.180.000 lira özel usulsüzlük cezası kesileceği, her bir belge nevine ilişkin olarak kesilecek özel usulsüzlük cezası toplamının her bir tespit için 259.200.000 lirayı, bir takvim yılı içinde ise 2.592.000.000 lirayı aşamayacağı hüküm altına alınmıştır. Bu hüküm uyarınca, yaptığı satış için herhangi bir belge düzenlemediği 20.06.1997 tarihli tutanakla tespit edilen mükellef adına özel usulsüzlük cezası kesilmesi yolunda yapılan işlemde kanuna aykırı bir husus bulunmamaktadır. Diğer taraftan, Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyetleri Hakkında 3100 sayılı Kanunun 4/3. maddesinde, "Yetkili mercilere gerekli kayıt ve tasdik işlemi yaptırılmadan veya ruhsatsız olarak ödeme kaydedici cihazlar, satılamaz, kiralanamaz, devredilemez veya diğer yollarla kullandırılamaz." denilmiştir. Anılan Kanunun Mükerrer 8/2. maddesinde ise Maliye Bakanlığınca belirlenip açıklanan usul ve esaslara uymayanlara, Vergi Usul Kanununa bağlı "Usulsüzlük Cezalarına Ait Cetvel'de yazılı birinci derece usulsüzlük cezalarının beş katı tutarında ceza kesileceği belirtilmiştir. Buna göre, adı geçen mükellefe, vergi dairesine kayıt yaptırmadan ödeme kaydedici cihaz kullanmaktan dolayı mükellefiyet grubu dikkate alınarak beş kat birinci derecede usulsüzlük cezası kesilmesi gerekmektedir. Ayrıca, 3100 sayılı Kanunla ilgili 3 Seri No.lu Genel Tebliğin 4. bölümündeki açıklamalara göre vergi dairesine kaydettirilmeyen ödeme kaydedici cihazlara ait fişler geçerli belge kabul edilmeyeceğinden, ödevlinin vergi dairesine kayıt ettirmeden düzenlediği ödeme kaydedici cihaz fişleri hakkında Vergi Usul Kanununun 353. maddesine göre özel usulsüzlük cezasının uygulanması gerekmektedir. Bilgi edinilmesini ve gereğinin buna göre yapılmasını rica ederim. Bakan a. Daire Başkanı
