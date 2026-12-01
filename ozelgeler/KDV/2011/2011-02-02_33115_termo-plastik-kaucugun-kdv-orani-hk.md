@@ -1,0 +1,51 @@
+---
+id: 33115
+tarih: "2011-02-02"
+ozelge_no: "B.07.1.GİB.4.42.16.02-KDV-2-2272-8"
+kanun_no: "3065"
+kanun: "KATMA DEĞER VERGİSİ KANUNU"
+kanun_id: "436"
+ilgili_maddeler:
+  - "Madde 28 Oran (1)"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/436/ozelge/33115"
+---
+
+# Termo Plastik Kauçuğun KDV Oranı hk.
+
+T.C. GELİR İDARESİ BAŞKANLIĞI KONYA VERGİ DAİRESİ BAŞKANLIĞI MÜKELLEF HİZMETLERİ GELİR GRUP MÜDÜRLÜĞÜ
+
+Sayı : B.07.1.GİB.4.42.16.02-KDV-2-2272-8 02/02/2011
+
+Konu : Termo Plastik Kauçuğun KDV Oranı
+
+İlgide kayıtlı özelge talep formunuzda; 4002.19.20.90.00 Gümrük İstatistik Pozisyon (GTİP) numaralı (İlk şekillerde veya levha, tabaka, şerit halinde) ürünün ithalinde uygulanacak katma değer vergisi (KDV) oranı sorulmaktadır.
+
+3065 sayılı KDV Kanununun, 1/2 nci maddesinde, her türlü mal ve hizmet ithalatının KDV' ye tabi olduğu hükme bağlanmıştır.
+
+KDV oranları, KDV Kanununun 28 inci maddesinin Bakanlar Kuruluna verdiği yetkiye dayanılarak yayımlanan 2007/13033 sayılı Bakanlar Kurulu Kararnamesi ile Kararnameye ekli (I) sayılı listede yer alan teslim ve hizmetler için %1, (II) sayılı listede yer alan teslim ve hizmetler için %8, listelerde yer almayan vergiye tabi işlemler için %18 olarak belirlenmiştir.
+
+KDV oranları ile ilgili Kararları birleştiren 2007/13033 sayılı Karar ile yapılan düzenlemeden önce; KDV oranları ile ilgili 2002/4480 sayılı Karar eki II sayılı listeye 6/3/2006 tarih ve 2006/10138 sayılı karar ile eklenen ve 9/3/2006 tarihinde yürürlüğe giren 16 ncı sırada "Pamuklu, yünlü, ipekli, sentetik, suni veya bunların karışımlarından örme dahil her nevi mensucat (pamuk, keten, ipek, sentetik,suni, kauçuk iplik, lif ve benzerleriyle, hayvan kıllarıyla, dokumaya elverişli maddelerle veya bunların karışımları ile birlikte; el tezgahlarında veya diğer şekillerde dokunsun dokunmasın, ağartılmış, boyanmış, baskılı vb. şekillerde olsun olmasın), emdirilmiş, sıvanmış, kaplanmış veya lamine edilmiş dokumaya elverişli mensucat, dokunmamış mensucat, vatka, keçe ile her nevi dantela, kordela, kordon ve işlemeler" yer almaktadır.
+
+Dolayısıyla pamuklu, yünlü, sentetik, suni veya bunların karışımlarından örülmüş veya dokunmuş mensucat, vatka, keçe ile bunların söz konusu maddelerle emdirilmiş, sıvanmış, kaplanmış veya lamine edilmiş olanları mensucat anlamında 16 ncı sıra ya da yer kaplaması anlamında 21 inci sıra kapsamında değerlendirilerek %8 oranında KDV' ye tabi tutulmuştur.
+
+Ancak, bu şekilde yapılan mensucat, mensucat anlamında (çadır bezinde olduğu gibi), dokunmuş mensucat üzerine emdirme, sıvama, kaplama veya lamine edilmiş olmaları nedeniyle de mensucat veya yer kaplaması olarak ya da suni deri ve kösele anlamında da levha, tabaka şeklinde olmaları nedeniyle ayakkabı (tabanı gibi) imalatında kullanılmaktadır.
+
+Özellikle 39 ve 40. Fasıllarda tanımlanan bu nevi eşyalar KDV oranları ile ilgili II sayılı listenin "B" bölümüne eklenen 16, 17, 18, 19, 20 ve 21 inci sıraların yalnızca biri veya birkaçı kapsamında da değerlendirilebilmektedir.
+
+KDV oranları ile ilgili Kararları birleştiren ve 31/12/2007 tarihinden itibaren yürürlüğe giren 24/12/2007 tarih ve 2007/13033 sayılı Karar ile yapılan düzenleme ile daha önce II sayılı listenin "B" bölümünün 15, 16, 17, 18, 19, 20 ve 21 inci sıralarında yer alan eşyalar aynı bölümün sırasıyla 3, 4, 5, 6, 7, 8 ve 9 uncu sıralarında aynen sayılmıştır.
+
+Özelge talep formunuzda 4002.19.20.90.00 Gümrük İstatistik Pozisyon (GTİP) numaralı ürünün (ilk şekillerde veya levha, tabaka, şerit halinde ) ayakkabı tabanı üretiminde kullanılan termo plastik kauçuğun hatalı olarak belirtildiği, 30/12/2010 tarih ve 27801 sayılı (1 inci mükerrer) Resmi Gazetede yayımlanan gümrük tarife istatistik pozisyon çetvelinde 4002.19.20.90.00 GTİP numarasındaki ürünün "Diğerleri Solisyon Polimerizasyonu ile üretilen stiren butadien kauçuk (E SBR) (Balyalar halinde)" şeklinde ifade edildiği anlaşılmıştır.
+
+Bu çerçevede, 30/12/2011 tarih ve 27801 sayılı (1 inci mükerrer) Resmi Gazetede yayımlanan Türk Gümrük Tarife Cetvelinin gerek 39 gerekse 40 ıncı Fasıllarına ait GTİP No.larında sayılan eşyalardan yalnız ayakkabı aksamında kullanılan nitelikte olan ( iç-dış taban, topuk ve ökçe gibi) ve ticari hayatta "suni deri ve kösele" olarak tanımlanan plaka ve levha şeklinde olanların 2007/13033 sayılı karar eki II sayılı listenin "B" bölümünün 4 üncü sırası kapsamında değerlendirilerek, ithal veya teslimleri % 8 oranında KDV' ye tabi tutulmuştur.
+
+Bu nedenlerle, firmanız tarafından TGTC' nin 40 ıncı faslına ait "4002.19.20.90.00 Diğerleri Solisyon Polimerizasyonu ile üretilen stiren butadien kauçuk (E SBR) (Balyalar halinde)" GTİP No.sundan ithal ettiği, ayakkabı tabanında kullanılan ürünün, 2006/10138 sayılı Kararın yürürlüğü olan 9/3/2006 tarihinden itibaren II sayılı listenin "B" bölümünün 16 ncı sırasında, 2007/13033 sayılı kararın yürürlüğü olan 31/12/2007 tarihinden itibaren de bu Kararın 4 üncü sırası kapsamında değerlendirilerek % 8 oranında KDV' ye tabi tutulması gerekmektedir.
+
+Bilgi edinilmesini rica ederim.
+
+( ...)
+
+(*) Bu Özelge 213 sayılı Vergi Usul Kanununun 413.maddesine dayanılarak verilmiştir.
+
+(**) İnceleme, yargı ya da uzlaşmada olduğu halde bu konuya ilişkin olarak yanlış bilgi verilmiş ise bu özelge geçersizdir.
+
+(***) Talebiniz üzerine tayin edilmiş olan bu özelgeye uygun işlem yapmanız hâlinde, bu fiilleriniz dolayısıyla vergi tarh edilmesi icap ederse, tarafınıza vergi cezası kesilmeyecek ve tarh edilen vergi için gecikme faizi hesaplanmayacaktır.
