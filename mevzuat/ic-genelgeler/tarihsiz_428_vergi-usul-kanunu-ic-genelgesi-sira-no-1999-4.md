@@ -1,0 +1,16 @@
+---
+tur: "ic_genelge"
+tur_adi: "İç Genelge"
+id: 428
+tarih: ""
+belge_no: ""
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+guncelleme: "2025-05-27T13:11:19.881909"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/icgenelge/428"
+---
+
+# VERGİ USUL KANUNU İÇ GENELGESİ SIRA NO : 1999/4
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü SAYI : B.07.0.GEL.0.30/3044-371-670 KONU : VERGİ USUL KANUNU İÇ GENELGESİ SIRA NO : 1999/4 ..................VALİLİĞİ (Defterdarlık: Gelir Müdürlüğüne) Gelir Vergisi Kanununun 75 inci maddesinin ikinci fıkrasının 5, 7, 12 ve 14 numaralı bentlerinde sayılan gelirleri elde eden kişiler hakkında, bankalardan bilgi istenilmiştir. Alınan yazılar değerlendirilmiş ve öncelikle tek bir hesaptaki tutarıyla 1998 yılı için beyanname verme sınırına ulaşmış veya aşmış kişiler tespit edilerek gerekli tarhiyatlar yapılmak üzere defterdarlıklara bildirilmiştir. Bunun üzerine bu durumda olan kişilerin 213 sayılı Vergi Usul Kanununun 371 inci maddesinde belirtilen pişmanlık hükümlerinden yararlanıp yararlanamayacakları hususunda tereddüte düşüldüğü anlaşılmış ve uygulama birliği sağlamak amacıyla aşağıdaki açıklamaların yapılmasına gerek duyulmuştur. Bilindiği üzere, 213 sayılı Vergi Usul Kanununun 4369 sayılı Kanunla değişmeden önceki "Pişmanlık ve Islah" başlıklı 371 inci maddesinde; beyana dayanan vergilerde kaçakçılık, ağır kusur, kusur mahiyetindeki kanuna aykırı hareketlerini ilgili makamlara kendiliğinden dilekçe ile haber veren mükelleflere maddede belirtilen kayıt ve şartlarla kaçakçılık, ağır kusur ve kusur cezalarının kesilmeyeceği hüküm altına alınmış ve maddenin 1 numaralı bendinde de; mükellefin keyfiyeti haber verdiği tarihten önce bir muhbir tarafından herhangi resmi bir makama dilekçe ile veya şifahi beyanı tutanakla tevsik edilmek suretiyle haber verilen husus hakkında ihbarda bulunulmamış olması (Dilekçe veya tutanağın resmi kayıtlara geçirilmiş olması şarttır.) gerektiği hükme bağlanmış bulunmaktadır. Madde hükmünden de anlaşılacağı üzere pişmanlık, temelinde vergi ziyaı yatan ve vergi dairesinin ıttılaına girmemiş bir olayın kendiliğinden ilgili makamlara haber verilmesi üzerine uygulanan bir müessesedir. Bu itibarla, Bankalardan alınan bilgilere dayanılarak Gelir Vergisi Kanununun 4369 sayılı Kanunla değişik 85 ve 86 ncı maddeleri uyarınca aynı Kanunun 75 inci maddesinin ikinci fıkrasının 5, 7, 12 ve 14 numaralı bentlerinde sayılan gelirleri elde ettikleri defterdarlıklara bildirilip, vergi dairelerine aktarılan mükelleflerden; bu gelirlerini beyan etmemek veya eksik beyan etmek suretiyle vergi ziyaına neden olanların Vergi Usul Kanununun 371 inci maddesinin 1 numaralı bendi kapsamında değerlendirilmesi ve bu mükelleflerin pişmanlık ve ıslah hükümlerinden yararlandırılmaması gerekmektedir. Ancak, vergi incelemesine başlanılmamış veya takdir komisyonuna sevk edilmemiş olmak kaydıyla vergi dairelerine intikal eden bilgilerden sonra verilecek beyannamelerin, Vergi Usul Kanununun 30 uncu maddesinin dördüncü fıkrası uyarınca kendiliğinden verilen beyanname olarak işleme tabi tutulacağı, bu beyannameler için 4369 sayılı Kanunla kaldırılmadan önceki 350 nci madde uyarınca kusur cezası kesileceği ve kesilecek bu cezalar için uzlaşma talebinde bulunulabileceği tabiidir. Bilgi edinilmesini ve gereğinin buna göre yerine getirilmesini rica ederim. Bakan a.
