@@ -1,0 +1,16 @@
+---
+tur: "genel_yazi"
+tur_adi: "Genel Yazı"
+id: 150
+tarih: "2002-08-29"
+belge_no: ""
+kanun_no: "492"
+kanun: "HARÇLAR KANUNU"
+kanun_id: "439"
+guncelleme: "2025-03-24T20:27:50.759002"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/439/genelyazilar/150"
+---
+
+# 492 SAYILI HARÇLAR KANUNUNA BAĞLI (6) ve (8) SAYILI TARİFELERDE YER ALAN BAZI HARÇLARIN TAHSİLİ HK.
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü SAYI : B.07.0.GEL.0.63/6330-81/36478 KONU : ........ VALİLİĞİNE (Defterdarlık: Gelir Müdürlüğü) İçişleri Bakanlığı Emniyet Genel Müdürlüğü ve bazı Defterdarlıklardan alınan yazılarda, Büyükşehir Belediyesi olmayan illerde 492 sayılı Harçlar Kanununa bağlı (6) ve (8) sayılı tarifelerde yer alan bazı harçların emniyet müdürlüğü binası içinde kurulacak bir veznede Defterdarlık memuru tarafından tahsil edilmesi talep edilmektedir. Bilindiği üzere, 492 sayılı Harçlar Kanununun 93 üncü maddesi, pasaport, ikamet tezkeresi ve tasdik harçlarının, ilgili kağıt ve belgelere harç pulu yapıştırılması veya basılı damga konulması suretiyle alınacağını, 94 üncü maddesi ise pasaport, ikamet tezkeresi ve tasdik harçlarının peşin olarak tahsil edileceğini hüküm altına almıştır. Kanunun 131 inci maddesinde ise "Harçlar, bu kanunun ilgili kısımlarında yazılı şekillerde ödenir. Ancak, Maliye Bakanlığı konunun özelliğini gözönünde bulundurarak, harçların, pul yapıştırılması makbuz karşılığı veya basılı damga vurdurulması veya sair bir şekilde tahsili için ilgili dairelere yetki verebilir." hükmü yer almaktadır. Aynı Kanunun, 132 nci maddesinde ise "Bu Kanunda aksine hüküm bulunmayan hallerde harçlar, harca mevzu olan işlemleri yapan daireler tarafından tahsil olunur. Maliye Bakanlığı lüzum gördüğü takdirde harçları doğrudan doğruya vergi dairelerince tahsil ettirmeye yetkilidir." hükmüne yer verilmiştir. Sözü edilen yetki hükümlerine dayanılarak, tüm illere duyurulan 1.2.1986 gün ve 7434 sayılı Tamim yazımızla (9) sayılı tarifede yer alan I-Tescil harçları, II-Sürücü belgesi harçları, III-Sınav harçları, IV-Sürücü belgesi vize harçları, V-Teknik muayene harçları ve VII-Geçici trafik belgeleri harçlarının tahsilinin ilgili trafik şube veya bürolarında bir vezne açılması veya yetkili bir memurun bulundurulması, daha sonra 6.5.1997 tarihli Makam Oluru ile nüfusu kalabalık ve iş yoğunluğunun fazla olduğu Büyükşehir Belediyesi olan illerde, (6) ve (8) sayılı tarife kapsamındaki bazı harçların emniyet müdürlüğünde defterdarlık adına açılacak bir vezne aracılığı ile veya bir memur görevlendirilerek tahsil edilmesi, 10.10.2001 tarihli Makam Oluru ile ise, harç tahsiline yetkili vergi dairesi bulunmayan veya vergi dairesine uzak olan Büyükşehir Belediyesi içindeki ilçelerde, pasaport harçlarının malmüdürlükleri veya pasaport şubelerinde sayman mutemetlerince tahsili hususlarında Defterdarlarımız yetkili kılınmıştır. Bu defa, mükelleflere kolaylık sağlamak amacıyla Büyükşehir Belediyesi olmayan illerde de (6) sayılı tarifede belirtilen pasaport harçlarının, ikamet tezkeresi harçlarının, (8) sayılı tarifede belirtilen silah ruhsat harçlarının bu belgeleri vermekle görevli emniyet müdürlüklerinde defterdarlık adına açılacak bir vezne aracılığı ile veya yetkili bir memur görevlendirilerek tahsili hususunda Defterdarlığınız yetkili kılınmıştır. Bilgi edinilmesini ve gereğinin buna göre ifasını rica ederim. Bakan a.

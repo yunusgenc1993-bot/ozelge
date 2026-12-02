@@ -1,0 +1,16 @@
+---
+tur: "genel_yazi"
+tur_adi: "Genel Yazı"
+id: 99
+tarih: "2002-01-16"
+belge_no: ""
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+guncelleme: "2025-03-24T19:38:18.006103"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/genelyazilar/99"
+---
+
+# İZMİR'DE MUCBİR SEBEP HALİNİN SÜRE UZATIMINA İLİŞKİN GENEL YAZI
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü SAYI : B.07.0.GEL.0.28/2810-13-866/02159 TARİH : 16.01.2002 İZMİR VALİLİĞİ (Defterdarlık:Gelir Müdürlüğüne) İLGİ : 21.12.2001 tarih ve GEL.0.28/2810-13-866/068334 sayılı yazımız. İlinizde 17 Aralık 2001 tarihinde meydana gelen sel felaketi nedeniyle Hasar Tespit Komisyonlarınca zarar gördüğü belirlenen yerlerde bulunan mükellefler için ilgide kayıtlı yazımız ile 17 Aralık 2001 tarihinde başlayan mücbir sebep halinin 14 Ocak 2002 tarihi mesai saati sonuna kadar devam edeceği, dolayısıyla bu sürenin mücbir sebep hali nedeniyle işlemeyen süre olarak kabul edileceği belirtilmişti. Ancak, ilinizden Bakanlığımıza intikal eden bilgilere göre, ilinizin Hasar Tespit Komisyonlarınca zarar gördüğü belirlenen yerlerde 17 Aralık 2001 tarihinde başlayan mücbir sebep halinin halen devam etmekte olduğu anlaşıldığından bu defa mücbir sebep halinin 14 Şubat 2002 tarihi mesai saati sonuna kadar devam edeceği, dolayısıyla bu sürenin mücbir sebep hali nedeniyle işlemeyen süre olarak kabulü uygun bulunmuştur. Buna göre; -20.12.2001 tarihine kadar verilmesi gereken Kasım, ayına ait gelir (stopaj) vergisine ilişkin muhtasar beyannamenin 18.02.2002 tarihi mesai saati sonuna kadar, -25.12.2001 tarihine kadar verilmesi gereken Kasım/2001 ayına ait katma değer vergisi beyannamesinin 23.02.2002 tarihi mesai saati sonun kadar verilmesi gerekmekte ise de bu tarihin resmi tatil gününe rastlaması nedeniyle resmi tatil gününü takip eden ilk iş günü olan 26.02.2002 tarihi mesai saati sonuna kadar, Aralık/2001, Ocak/2002 aylarına ait gelir (stopaj) vergisine ilişkin muhtasar beyannamelerinin 06.03.2002 tarihi, aynı aylara ait katma değer vergisi beyannamelerinin ise 11.03.2002 tarihi mesai saati sonuna kadar, verilmesi ve bu vergilerin aynı süre içinde ödenmesi gerekmektedir. Beyanname verme süreleri mücbir sebep hali kapsamına giren diğer beyannamelerde de beyanname verme süreleri yukarıda açıklandığı şekilde hesaplanacaktır. Yukarıda belirtilen süreler içerisinde verilmiş olan beyannamelerin kanuni süresi içerisinde verilmiş sayılacağı tabiidir. Vergi Usul Kanununun 111 inci Maddesine Göre Ödeme Sürelerinin Belirlenmesi Vergi Usul Kanununun 111 inci maddesine 4731 sayılı Kanunun 4 üncü maddesinin (B) fıkrası ile eklenmiş bulunan hükmün Bakanlığımıza verdiği yetki uyarınca, sel felaketi nedeniyle Hasar Tespit Komisyonlarınca zarar gördüğü belirlenen yerlerdeki mükelleflerce 17.12.2001 tarihi ile 14.02.2002 tarihi arasında ödenmesi gereken ve mücbir sebep kapsamında yasal olarak ödeme süresi uzatılamayan vergi, fon ve payların ödeme süreleri, vadelerinin bitim tarihinden itibaren 1 ay uzatılmıştır. Öte yandan, ilinizde 17 Aralık 2001 tarihinde meydana gelen sel felaketi nedeniyle Hasar Tespit Komisyonlarınca zarar gördüğü belirlenen yerlerde bulunan mükellefler hakkında vergi kanunlarının uygulanmasına yönelik olarak ilgide kayıtlı yazımız ile yapılan diğer açıklamalar geçerli olacaktır. Bilgi edinilmesi ve gereğini rica ederim. Maliye Bakanı
