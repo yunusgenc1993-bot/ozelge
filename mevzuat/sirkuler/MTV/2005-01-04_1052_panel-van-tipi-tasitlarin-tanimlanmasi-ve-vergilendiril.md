@@ -1,0 +1,28 @@
+---
+tur: "sirkuler"
+tur_adi: "Sirküler"
+id: 1052
+tarih: "2005-01-04"
+belge_no: "Motorlu Taşıtlar Vergisi Kanunu-2/2005-1."
+kanun_no: "197"
+kanun: "MOTORLU TAŞITLAR VERGİSİ KANUNU"
+kanun_id: "441"
+guncelleme: "2025-03-24T20:36:06.809493"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/441/sirkuler/1052"
+---
+
+# Panel van tipi taşıtların tanımlanması ve vergilendirilmesi
+
+T.C. MALİYE BAKANLIĞI Gelirler Genel Müdürlüğü Motorlu Taşıtlar Vergisi Sirküleri/2
+
+Konusu : Panel van tipi taşıtların tanımlanması ve vergilendirilmesi.
+
+Tarihi : 04/01/2005
+
+Sayısı : Motorlu Taşıtlar Vergisi Kanunu-2/2005-1.
+
+İlgili olduğu maddeler : Motorlu Taşıtlar Vergisi Kanunu Madde 2,6.
+
+1 - Giriş 5035 sayılı Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun(1) 21 inci maddesi ile 197 sayılı Motorlu Taşıtlar Vergisi Kanununun(2) 2 nci maddesi yeniden düzenlenmiştir. 5035 sayılı Kanunun 24 üncü maddesi ile Motorlu Taşıtlar Vergisi Kanununun 6 ncı maddesinde yer alan ( II ), ( III ) ve ( IV ) sayılı tarifeler değiştirilmiş ve ( II ) sayılı tarifenin 2 nci fıkrası ile panel van ve motorlu karavanlar yaşları ve motor silindir hacimlerine göre motorlu taşıtlar vergisine tabi tutulmuştur. Motorlu taşıtlar vergisi uygulamasında ( II ) sayılı tarifenin 2 nci fıkrasında yer alan panel van tipi taşıtların vergilendirilmesi ile ilgili hususlar, bu sirkünün konusunu oluşturmaktadır. 2 - Panel Van Tipi Taşıtların Tanımlanması Motorlu Taşıtlar Vergisi Kanununun 5035 Kanunun 21 inci maddesi ile değiştirilen 2 nci maddesinin 8 numaralı bendinde; "Panel van: Azami toplam ağırlığı 3500 kilogramı geçmeyen, kapalı kasalı (yandan camlı olanlar dahil), sürücü kısmından başka tek veya fazla sıralı oturma yeri bulunan, insan ve yük taşımak için imal edilmiş bulunan taşıtlardır." şeklinde tanımlanmıştır. Bu tanıma göre, Motorlu Araç Tescil Belgesinde ve Motorlu Araç Trafik Belgesinde "kapalı kasalı çift sıralı kamyonet", "yandan camlı panel van", "panel van", "kapalı kasalı kamyonet", "yandan camlı kamyonet" gibi çeşitli şekillerde tanımlanan taşıtlardan, panel van tanımına uygun olanlar; azami toplam ağırlığı 3500 kilogramı geçmeyen, kapalı kasalı (yandan camlı olanlar dahil), sürücü kısmının bulunduğu ön sıranın arkasında tek veya fazla sıralı (çift sıra) oturma yeri bulunan insan ve yük taşımak için imal edilmiş taşıtlardır. Ayrıca, bu taşıtların "Motorlu Araç Tescil Belgesi" nin istiap haddi bölümünde 3+1, 4+1 şeklinde kişi sayısı belirtilmek suretiyle taşıtın çift veya daha fazla sıralı oturma yerinin olduğu belirtilmektedir. Buna göre, sürücü kısmının (şoför mahallinin) bulunduğu ön sıranın; a) Arka kısımda oturma yeri bulunmayan ve "Motorlu Araç Tescil Belgesi" ile "Motorlu Araç Trafik Belgesi" nin istiap haddi bölümünde 2, 2+1 şeklinde kişi sayısı belirtilen kapalı kasalı kamyonetler (yandan camlı olanlar dahil) kamyonet, b) Arka kısımda oturma yeri bulunan ve "Motorlu Araç Tescil Belgesi" ile "Motorlu Araç Trafik Belgesi" nin istiap haddi bölümünde 3+1, 4+1 veya 5 şeklinde kişi sayısı belirtilen "çift sıra koltuklu", "üç sıra koltuklu" kapalı kasalı kamyonetler (yandan camlı olanlar dahil) panel van, olarak vergiye tabi tutulacaktır. Diğer taraftan, bu hükmün uygulanmasına yönelik yeni tescil işlemleri yapılacak kapalı kasalı kamyonet tipi taşıtlarla ilgili olarak, İçişleri Bakanlığı Emniyet Genel Müdürlüğü tarafından il emniyet müdürlüklerine verilen talimatta N1 sınıfı araçlardan kapalı kasa olanların ilk tescili sırasında, camlarının açık veya kapalı olmasına bakılmaksızın araç tescil ve trafik belgesi, müracaat ve işlem formu ile diğer evraklardaki "araç cinsi" bölümüne aracın karayolları uygunluk belgesinin 42.1 bendinde yer alan "koltukların sayısı ve konumu" kısmında belirtilen bilgiler doğrultusunda; aracın sadece ön kısmında sürücünün oturduğu sıranın (şoför mahalli) bulunması halinde "kapalı kasa kamyonet", sürücünün oturduğu koltuğun bulunduğu sıranın arka kısmında tek sıra koltuk var ise "araç cinsi" bölümüne kapalı kasa kamyonet yazılıp yanına veya alt tarafına parantez içinde "çift sıra koltuklu", sürücünün oturduğu koltuğun bulunduğu sıranın arka kısmında iki sıra koltuk var ise "araç cinsi" bölümüne kapalı kasa kamyonet yazılıp yanına veya alt tarafına parantez içinde "üç sıra koltuklu" ibaresinin yazılacağı, aracın yanlarının kapalı veya camlı olması aracın sınıfını değiştirmediğinden, bu bilgilerin "araç cinsi" hanesine yazılmayacağı, açıklama yapılması gereken hususların tescil belgesinin arka yüzüne diğer bilgiler bölümüne yazılacağı bildirilmiştir. Buna göre, trafik tescil kuruluşlarınca yeni tescil işlemleri yapılacak olan (panel van tipi) kapalı kasa kamyonetler (yan taraflarının camlı veya kapalı olduğuna bakılmaksızın) için verilecek olan Motorlu Araç Tescil Belgesinin ve Motorlu Araç Trafik Belgesinin "araç cinsi bölümüne" "kapalı kasa kamyonet" ifadesinin yanına veya alt tarafına parantez içinde "çift sıra koltuklu", "üç sıra koltuklu" şeklinde bilgiler yazılacaktır. Ayrıca, aracın yanlarının kapalı veya camlı olması aracın sınıfını değiştirmediğinden, bu bilgiler, aracın tescil belgesinin arka yüzüne diğer bilgiler bölümüne yazılacaktır. 3 - Panel Van Tipi Taşıtların Vergilendirilmesi Motorlu Taşıtlar Vergisi Kanununun 2 nci maddesinde tanımı yapılan panel van tipi taşıtlar; 5035 sayılı Kanunun 24 üncü maddesi ile değiştirilen Motorlu Taşıtlar Vergisi Kanununun 6 ncı maddesinde yer alan ( II ) sayılı tarifenin 2 nci fıkrası gereğince panel van olarak motorlu taşıtlar vergisine tabi tutulacaktır. Duyurulur. (1) 02/01/2004 tarihli ve 25334 (Mükerrer) sayılı Resmi Gazete'de yayımlanmıştır. (2) 23/02/1963 tarihli ve 11342 sayılı Resmi Gazete'de yayımlanmıştır.
+
+Osman ARIOĞLU Bakan a. Gelirler Genel Müdürü
