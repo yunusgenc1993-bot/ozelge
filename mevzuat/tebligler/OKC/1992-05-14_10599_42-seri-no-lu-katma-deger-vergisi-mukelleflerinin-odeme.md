@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 10599
+tarih: "1992-05-14"
+belge_no: "21228"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+guncelleme: "2025-03-24T20:40:51.877523"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/teblig/10599"
+---
+
+# 42 SERİ NO'LU KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUNLA İLGİLİ GENEL TEBLİĞ(*)
+
+Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanunun uygulanması ile ilgili olarak aşağıdaki hususların açıklanmasına gerek duyulmuştur. Bilindiği üzere, ödeme kaydedici cihazları kullanma mecburiyeti perakende satış yapan (satışı yapılan malları aynen veya işlendikten sonra satışını yapanlar dışında kalan kimselere satan veya aynı kimselere hizmet veren) birinci ve ikinci sınıf tüccarların Vergi Usul Kanunu hükümlerine göre fatura kullanmak mecburiyetinde bulunmadıkları satışlarının belgelendirilmesi için getirilmiştir. Fatura kullanma mecburiyetine ilişkin olarak, 213 sayılı Vergi Usul Kanununun 232 nci maddesinin ikinci fıkrasında yer alan ve 24 Nisan 1992 tarihine kadar 500.000 TL. olarak uygulanan had, 92/2924 sayılı Kararname ile 24 Nisan 1992 tarihinden geçerli olmak üzere 800.000 liraya yükseltilmiştir. Buna göre, perakende ticaretle uğraşan veya hizmet ifa eden birinci ve ikinci sınıf tüccarlar, 24 Nisan 1992 tarihinden itibaren Vergi Usul Kanununun 232 nci maddesinin birinci fıkrasında sayılanlar dışında kalanlara yapılan ve bedeli 800.000 liranın altında bulunan mal veya hizmet satışlarını fatura istenmemesi halinde ödeme kaydedici cihazları kullanmak suretiyle belgelendireceklerdir. 3100 sayılı Kanun kapsamına girmekle beraber daha önce herbir mal veya hizmet satışının bedeli 500.000 lirayı aştığından bütün satışları için Vergi Usul Kanununa göre fatura düzenlemek zorunda olan ve bu nedenle de ödeme kaydedici cihazları kullanma mecburiyetinin dışında kalan mükelleflerin de 24 Nisan 1992 tarihinden itibaren Vergi Usul Kanununun 232 nci maddesinin birinci fıkrasında sayılanlar dışındakilere bedeli 800.000 lirayı aşmayan satışlarının bulunması halinde ödeme kaydedici cihazları kullanma mecburiyetleri doğmaktadır. Şu kadar ki bahsi geçen mükelleflerin, ödeme kaydedici cihazları kullanma mecburiyeti 3100 sayılı Kanunla ilgili 36 seri No.lu Genel Tebliğin 2/f bölümünde açıklandığı şekilde Vergi Usul Kanununun 232 nci maddesinde sayılanlar dışındakilere (24 Nisan 1992 tarihinden sonra) bedeli 800.000 lirayı aşmayan satışın yapıldığı tarihten itibaren 30 gün içerisinde başlayacaktır. Diğer bir ifade ile perakende mal satışı veya hizmet ifası ile uğraşan mükellefler, 24 Nisan 1992 tarihinden itibaren Vergi Usul Kanununun 232 inci maddesinde sayılanlar dışındakilere bedeli 800.000 liranın altında kalan bir satış yaptıkları takdirde, bu satışın yapıldığı tarihten itibaren 30 gün içerisinde ödeme kaydedici cihaz kullanmak mecburiyetindedirler. Satışlarının tamamı, Vergi Usul Kanununun 232 nci maddesinde sayılanlara olan veya herbir satışının bedeli 800.000 lirayı (bu tutar bugün için geçerli olup artırıldığı takdirde belirlenecek yeni tutarı) aşan mükelleflerin ise ödeme kaydedici cihaz kullanma mecburiyetleri bulunmamaktadır. Tebliğ olunur. (*) Güncelliği Kalmamıştır.

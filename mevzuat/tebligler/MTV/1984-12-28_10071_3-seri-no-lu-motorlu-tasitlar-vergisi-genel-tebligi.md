@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 10071
+tarih: "1984-12-28"
+belge_no: "18619"
+kanun_no: "197"
+kanun: "MOTORLU TAŞITLAR VERGİSİ KANUNU"
+kanun_id: "441"
+guncelleme: "2025-03-24T20:36:07.101613"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/441/teblig/10071"
+---
+
+# 3 SERİ NO'LU MOTORLU TAŞITLAR VERGİSİ GENEL TEBLİĞİ
+
+18.2.1963 gün ve 197 sayılı Motorlu Taşıtlar Vergisi Kanununda değişiklik yapan 29 Kasım 1984 gün ve 3088 sayılı Kanun, 6 Aralık.1984 tarihli Resmi Gazetede yayınlanarak yürürlüğe girmiştir. Bu Kanunla yapılan değişikliklerle ilgili olarak aşağıdaki hususların duyurulması gerekli görülmüştür. I _ Vergileme Ölçü ve Hadleri Kanunun vergileme ölçü ve hadlerinin belirlendiği 5 ve 6 ncı maddelerinde yer alan (I), (II), (III) ve (IV) sayılı tarifelerdeki vergi miktarları, bu kanunla 1.1.1985 tarihinden geçerli olmak üzere yeniden tespit edilmiştir. Ayrıca, bu Kanunun 5 inci maddesindeki (I) Sayılı tarifedeki vergi hadlerinin spor veya lüks otomobiller için % 100 zamlı olarak uygulanmasına devam olunacak, spor veya lüks özelliğinin tespiti ise "11 Seri No'lu Taşıt Alım Vergisi Genel Tebliğinde" belirtilen esaslara göre yapılacaktır.(*(*) Güncelliği Kalmamıştır.) Diğer taraftan, Kanunun 6 ncı maddesinde yapılan değişiklikle, (II) Sayılı tarifeye göre, kullanım amacı dikkate alınarak "taksi" olarak vergilendirmekte olan taşıtlar, maddede yapılan değişikliğin yürürlüğe girdiği 1.1.1985 tarihinden itibaren (I) Sayılı tarifeye göre vergilendirilecektir. Aynı maddede yer alan (II) sayılı tarifedeki, lastik tekerlekli traktörler ile motosikletler, yük-yolcu motosikletleri tarifeden çıkarıldığından, bu taşıtlar 1.1.1985 tarihinden itibaren motorlu taşıtlar vergisine tabi tutulmayacaktır. Yine, bu maddede yapılan değişiklikle, "Türk Hava Yolları Ananim Ortaklığı", verginin kapsamı dışında tutulan kuruluşlar arasından çıkarılmıştır. Buna göre vergi kapsamına alınan Türk Hava Yolları Anonim Ortaklığı, sahip olduğu uçak ve helikopterlerden dolayı Motorlu Taşıtlar Vergisine tabi tutulacaktır. II _ Yürürlük 1. Bu kanunun geçici 1 inci maddesinde, "28.2.1980 tarihine kadar ki dönemlere ait olarak tahakkuk edip de bu kanunun yürürlüğe girdiği tarihe kadar tahsil edilmemiş bulunan Motorlu Kara Taşıtları Vergileri ile bunlara ilişkin cezalar ve gecikme zamları terkin olunur." denilmektedir. Bu hükme göre, 197 Sayılı Motorlu Kara Taşıtları Vergisi Kanunu hükümlerine göre 28.2.1980 tarihine kadar ki dönemlere ait olarak tahakkuk ettirilip de 6.12.1984 tarihine kadar tahsil edilmemiş motorlu kara taşıtları vergileri ile bunlara ilişkin cezalar ve gecikme zamları 6.12.1984 tarihi itibariyle terkin edilecektir. 2. Bu Kanununun 1 ve 2 inci maddeleri ele arttırılan (I), (II), (III) ve (IV) Sayılı tarifelerdeki vergi hadleri, 1.1.1985 tarihinden itibaren uygulanacaktır. Kanunun geçici 1 inci maddesi ve Maliye ve Gümrük Bakanlığına yetki veren hükümleri ile 1 ve 2 inci maddeleri, dışında kalan hükümleri, 1.1.1986 tarihinde yürürlüğe gireceğinden, 197 Sayılı Kanunun bu konulardaki mevcut hükümlerinin uygulanmasına 1.1.1986 tarihine kadar devam edilecektir. 3. Bu Kanunun Taşıt pulu ile ödeme esasına göre düzenlenen ve 1.1.1986 tarihinden itibaren bu yürürlüğe girecek maddeleri ile ilgili uyulamaya ilişkin açıklamalar daha sonra yapılacaktır. Tebliğ olunur.

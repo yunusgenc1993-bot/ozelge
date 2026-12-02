@@ -1,0 +1,64 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 11775
+tarih: "2023-08-09"
+belge_no: "32274"
+kanun_no: "7440"
+kanun: "BAZI ALACAKLARIN YENİDEN YAPILANDIRILMASI İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN"
+kanun_id: "468"
+guncelleme: "2025-05-09T20:45:38.530268"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/468/teblig/11775"
+---
+
+# Bazı Alacakların Yeniden Yapılandırılmasına Dair 7440 Sayılı Kanun Genel Tebliği (Seri No: 4)
+
+Amaç ve kapsam
+
+MADDE 1- (1) Bu Tebliğin amacı, 9/3/2023 tarihli ve 7440 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 9 uncu maddesinin on dokuzuncu fıkrasının uygulamasına dair usul ve esasları düzenlemektir.
+
+Dayanak
+
+MADDE 2- (1) Bu Tebliğ, 7440 sayılı Kanunun 9 uncu maddesinin yirminci fıkrasına dayanılarak hazırlanmıştır.
+
+İlgili mevzuat
+
+MADDE 3- (1) 7440 sayılı Kanunun 9 uncu maddesinin on dokuzuncu fıkrasında;
+
+“(19) 213 sayılı Kanunun 15 inci maddesine göre, Hazine ve Maliye Bakanlığınca mücbir sebep hâli ilan edilen yerlerde bu hâlin, bu maddenin birinci fıkrasının (a) bendinde belirlenen başvuru süresince devam etmesi durumunda, bu yerlerdeki dairelere (alacaklı idarelere) yapılacak başvurunun süresi mücbir sebep hâlinin sona erdiği tarihi takip eden üçüncü ayın sonuna kadar (bu tarih dâhil) uzar, bu takdirde Kanun kapsamında ödenmesi gereken tutarların ilk taksiti; başvuru süresinin sona erdiği tarihi takip eden ayın sonuna kadar (bu tarih dâhil), diğer taksitler ise bu taksiti takip eden aylık dönemler hâlinde bu Kanun hükümlerine göre ödenir. Şu kadar ki, bu Kanunun 6 ncı maddesi kapsamında ödenmesi gereken tutarlar beyanname verme süresi içinde, taksitle yapılacak ödemelerde ise ilk taksit beyanname verme süresi içinde, diğer taksitler izleyen aylarda ödenir.”
+
+hükmü yer almaktadır.
+
+(2) 25/3/2023 tarihli ve 32143 sayılı Resmî Gazete’de yayımlanan Bazı Alacakların Yeniden Yapılandırılmasına Dair 7440 Sayılı Kanun Genel Tebliği (Seri No: 1)’nin; “V/E-MATRAH VE VERGİ ARTIRIMINA İLİŞKİN ORTAK HÜKÜMLER” başlıklı kısmının “1-Matrah ve Vergi Artırımı ile Matrah Beyanı Dolayısıyla Hesaplanan Vergilerin Ödenmesi” alt başlıklı bölümünde, “VI- İŞLETME KAYITLARININ DÜZELTİLMESİNE İLİŞKİN HÜKÜMLER” başlıklı kısmında ve “VIII/C- MÜCBİR SEBEP HALLERİNDE KANUNDAN YARARLANMA” başlıklı bölümünün (4) numaralı maddesinde, 7440 sayılı Kanunun 9 uncu maddesinin on dokuzuncu fıkrası uygulamasına ilişkin açıklamalar yer almaktadır.
+
+Mücbir sebep hali düzenlemesi
+
+MADDE 4- (1) 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun 15 inci maddesine istinaden, 6/2/2023 tarihinde Kahramanmaraş ilinde meydana gelen depremlerden etkilenen Adana, Adıyaman, Diyarbakır, Elazığ, Gaziantep, Hatay, Kahramanmaraş, Kilis, Malatya, Osmaniye ve Şanlıurfa illeri ile Sivas İli Gürün İlçesinde 6/2/2023 ile 31/7/2023 tarihleri arasında (bu tarihler dâhil) Hazine ve Maliye Bakanlığı tarafından mücbir sebep hâli ilan edilmiş olup Adıyaman, Hatay, Kahramanmaraş ve Malatya illeri ile Gaziantep İlinin İslahiye ve Nurdağı ilçeleri için mücbir sebep halinin 30/11/2023 tarihine kadar devam etmesi uygun bulunmuştur.
+
+Mücbir sebep hali kapsamında 7440 sayılı Kanuna göre başvuru ve ödeme süreleri
+
+MADDE 5- (1) Adıyaman, Hatay, Kahramanmaraş ve Malatya illeri ile Gaziantep İlinin İslahiye ve Nurdağı ilçeleri için mücbir sebep hali 30/11/2023 tarihinde sona ereceğinden, bu yerlerdeki dairelere 7440 sayılı Kanun kapsamında yapılacak başvuruların 29/2/2024 tarihine kadar yapılması ve ödenecek birinci taksitin (peşin ödeme dâhil) 31/3/2024 (bu tarihin resmî tatile rastlaması nedeniyle 1/4/2024) tarihine, ikinci taksitin 30/4/2024 tarihine kadar (bu tarihler dâhil), diğer taksitlerin ise takip eden aylarda ödenmesi gerekmektedir.
+
+(2) Mücbir sebep hali devam eden Adıyaman, Hatay, Kahramanmaraş ve Malatya illeri ile Gaziantep İlinin İslahiye ve Nurdağı ilçelerinde mükellefiyet kaydı bulunanların;
+
+- 7440 sayılı Kanunun 5 inci maddesi ile geçici 1 inci maddesi kapsamında matrah ve vergi artırımından yararlanmak istemeleri halinde 29/2/2024 tarihine kadar, söz konusu maddede belirtilen şekilde beyan veya bildirimde bulunmaları, hesaplanan veya artırılan gelir, kurumlar ve katma değer vergisi ile gelir (stopaj) ve kurumlar (stopaj) vergisi tutarlarını 31/3/2024 tarihine kadar (bu tarih dâhil) tamamen veya talep etmeleri hâlinde ilk taksiti Mart/2024 ayından başlamak üzere aylık dönemler halinde on iki eşit taksitte ödemeleri,
+
+- 7440 sayılı Kanunun 6 ncı maddesinin birinci fıkrası hükmünden yararlanmak istemeleri halinde bu fıkra kapsamında KDV stok beyanına ilişkin beyanname ve eki envanter listesini mücbir sebep halinin sona erdiği tarihi takip eden üçüncü ayın sonu olan 29/2/2024 tarihine kadar vermeleri, yapılacak beyan üzerine tahakkuk edecek tutarları aynı süre içinde ödemeleri,
+
+- 7440 sayılı Kanunun 6 ncı maddesinin birinci fıkrasının (d) bendiyle, ÖTV’nin konusuna giren malları bu madde kapsamında beyan eden ve alış belgelerini ibraz edemeyen mükelleflerin, bu malların beyan tarihindeki miktarı ve emsal bedeli üzerinden geçerli olan ÖTV’yi Bazı Alacakların Yeniden Yapılandırılmasına Dair 7440 Sayılı Kanun Genel Tebliği (Seri No: 1) ekindeki (Ek:20) beyannameyi mücbir sebep halinin sona erdiği tarihi takip eden üçüncü ayın sonu olan 29/2/2024 tarihine kadar vermeleri ve yapılacak beyan üzerine tahakkuk edecek tutarları aynı süre içinde ödemeleri,
+
+- 7440 sayılı Kanunun 6 ncı maddesinin ikinci fıkrası hükmünden yararlanmak istemeleri halinde bu fıkra kapsamında kayıtlarında yer aldığı hâlde işletmelerinde mevcut olmayan emtia, makine, teçhizat ve demirbaşlarını fatura düzenlemek ve her türlü vergisel yükümlülüklerini yerine getirmek suretiyle mücbir sebep halinin sona erdiği tarihi takip eden üçüncü ayın sonu olan 29/2/2024 tarihine kadar kayıt ve beyanlarına intikal ettirmeleri, bu kapsamda ödenmesi gereken katma değer vergisinin, ilk taksitini beyanname verme süresi içinde, izleyen taksitlerini beyanname verme süresini takip eden birinci ve ikinci ayda olmak üzere üç eşit taksitte ödemeleri (ancak talep edilmesi hâlinde, taksitlendirilebilecek tutarın defaten ödenebilmesi de mümkündür.),
+
+- 7440 sayılı Kanunun 6 ncı maddesinin üçüncü fıkrası hükmünden yararlanmak istemeleri halinde bu fıkra kapsamında 31/12/2022 tarihi itibarıyla düzenlenen bilançolarında görülmekle birlikte işletmelerinde bulunmayan kasa mevcutları ve işletmenin esas faaliyet konusu dışındaki işlemleri dolayısıyla (ödünç verme ve benzer nedenlerle ortaya çıkan) ortaklarından alacaklı bulunduğu tutarlar ile ortaklara borçlu bulunduğu tutarlar arasındaki net alacak tutarları ile bunlarla ilgili diğer hesaplarda yer alan işlemlerini, mücbir sebep halinin sona erdiği tarihi takip eden üçüncü ayın sonu olan 29/2/2024 tarihine kadar vergi dairelerine beyan etmek suretiyle düzeltmeleri ve beyan edilen tutarlar üzerinden hesaplanan vergiyi beyanname verme süresi içinde ödemeleri,
+
+gerekmektedir.
+
+(3) Adana, Diyarbakır, Elazığ, Gaziantep (İslahiye ve Nurdağı ilçeleri hariç), Kilis, Osmaniye ve Şanlıurfa illeri ile Sivas ili Gürün ilçesinde mücbir sebep hali 31/7/2023 tarihinde sona erdiğinden, bu yerlerde bulunan dairelere 7440 sayılı Kanun kapsamında yapılacak başvuru ve ödemelerin Bazı Alacakların Yeniden Yapılandırılmasına Dair 7440 Sayılı Kanun Genel Tebliği (Seri No: 1)’nde yapılan açıklamalara göre yapılması gerekmektedir.
+
+Yürürlük
+
+MADDE 6- (1) Bu Tebliğ yayımı tarihinde yürürlüğe girer.
+
+Yürütme
+
+MADDE 7- (1) Bu Tebliğ hükümlerini Hazine ve Maliye Bakanı yürütür.

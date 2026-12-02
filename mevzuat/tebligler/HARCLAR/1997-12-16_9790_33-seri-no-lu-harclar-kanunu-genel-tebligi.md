@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 9790
+tarih: "1997-12-16"
+belge_no: "23202"
+kanun_no: "492"
+kanun: "HARÇLAR KANUNU"
+kanun_id: "439"
+guncelleme: "2025-03-24T20:27:50.995732"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/439/teblig/9790"
+---
+
+# 33 SERİ NO'LU HARÇLAR KANUNU GENEL TEBLİĞİ
+
+492 sayılı Harçlar Kanununun 20/12/1990 gün ve 20731 sayılı Resmi Gazete'de yayımlanan 3689 sayılı Kanunun 11 inci maddesi ile değiştirilen ve 01/01/1991 tarihinde yürürlüğe giren mükerrer 138 inci maddesinde, ".... Her takvim yılı başından geçerli olmak üzere önceki yılda uygulanan maktu harçlar (maktu ve nispi harçların asgari ve azami miktarlarını belirleyen hadler dahil) o yıl için tespit ve ilan olunan yeniden değerleme oranında artırılır. Bu suretle hesaplanan harç miktarlarında 100 lira kesirleri nazara alınmaz." hükmüne yer verilmiştir. Bakanlığımızca 1997 yılı için yeniden değerleme oranı % 80,4 olarak tespit edilmiş ve 259 Sıra No.lu Vergi Usul Kanunu Genel Tebliği ile ilan edilmiş bulunmaktadır. Buna göre, 492 sayılı Kanunun mükerrer 138 inci maddesi hükmü gereğince, Kanuna bağlı tarifelerde yer alan ve 31 Seri No.lu Harçlar Kanunu Genel Tebliği ile tespit edilen maktu harçlar (maktu ve nispi harçların asgari ve azami miktarlarını belirleyen hadler dahil), yeniden değerleme oranında artırılmış ve 01/01/1998 tarihinden itibaren uygulanacak miktarları Tebliğ ekindeki tarifelerde gösterilmiştir. Ekli 2, 5 ve 7 sayılı tarifelerin bazı pozisyonlarında, (beher rüsum tonilatosundan gibi), birim değer üzerinden alınacak maktu harç tutarları yer almaktadır. Sözü edilen maktu harç tutarlarının, toplam değere tatbiki sonucu bulunacak olan ve asgari ve azami hadler arasında kalan harcın 100 lira kesirleri de tahsil edilmeyecektir. Tebliğ olunur. (1) SAYILI TARİFE (Yargı Harçları) (2) SAYILI TARİFE (Noter Harçları) (3) SAYILI TARİFE (Vergi Yargısı Harçları) (4) SAYILI TARİFE (Tapu ve Kadastro İşlemlerinden Alınacak Harçlar) (5) SAYILI TARİFE (Konsolosluk Harçları) (6) SAYILI TARİFE (Pasaport, Vize, İkamet Tezkeresi ve Dışişleri Bakanlığı Tasdik Harçları) (7) SAYILI TARİFE (Gemi ve Liman Harçları) (8) SAYILI TARİFE (İmtiyazname, Ruhsatname ve Diploma Harçları) (9) SAYILI TARİFE (Trafik Harçları)

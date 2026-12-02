@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 10605
+tarih: "1991-07-19"
+belge_no: "20934"
+kanun_no: "3100"
+kanun: "KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUN"
+kanun_id: "443"
+guncelleme: "2025-05-23T20:14:07.509058"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/443/teblig/10605"
+---
+
+# 34 SERİ NO'LU KATMA DEĞER VERGİSİ MÜKELLEFLERİNİN ÖDEME KAYDEDİCİ CİHAZLARI KULLANMALARI MECBURİYETİ HAKKINDA KANUNLA İLGİLİ GENEL TEBLİĞ(*)
+
+Bilindiği üzere, 3482 sayılı Kanunun Geçici 2 nci maddesinde "Maliye ve Gümrük Bakanlığı 3100 sayılı Kanunun 5 nci maddesine göre ödeme kaydedici cihaz kullanma mecburiyetinde olan mükelleflerin, bu mecburiyetlerinin başlama tarihlerini, mükelleflerin satış tutarları veya gayrisafi iş hasılatına göre üç yıla kadar uzatmaya ve yıl içinde kademeli olarak yaymaya yetkilidir." denilmiştir. Anılan hükümle Bakanlığımıza tanınan yetkiye dayanılarak, 8 Mayıs 1991 gün ve 20865 sayılı Resmi Gazete'de yayınlanan 30 Seri No'lu Genel Tebliğ ile "28 Seri No'lu Genel Tebliğe göre 1990 yılı satışları veya gayrisafi iş hasılatı 15.000.000.- lirayı aşması nedeniyle 1 Mayıs 1991 tarihinden itibaren ödeme kaydedici cihaz kullanma mecburiyeti başlayan mükellefler ile Tebliğin 2 nci bölümünün (a, b, c, d, e ve f fıkralarında belirtildiği şekilde yeni işe başlama ve sonradan mecburiyet kapsamına girme gibi nedenlerle 60 gün içerisinde cihaz kullanması gereken mükelleflerden mecburiyetinin başladığı tarihe kadar cihaz alamayanlar için bu süre 1 Temmuz 1991 (1 Temmuz dahil) tarihine kadar" uzatılmıştır. Buna göre, yukarıda bahsi geçen ve mecburiyetlerinin başlama tarihinden önce cihazlarını almış bulunan mükelleflerin, ilgili vergi dairesine gerekli kayıt ve tasdik işlemini yaptırmak suretiyle cihazlarını belirtilen süreler içerisinde kullanmaya başlamaları gerekmektedir. Diğer taraftan, 28 Seri No'lu Genel Tebliğe göre, 1990 yılı satışları veya gayrisafi iş hasılatı; _ 15.000.000.- lirayı aştığından 1 Mayıs 1991 (Daha sonra 1 Temmuz'a uzatıldı) _ 10.000.000._ lirayı aştığından 1 Temmuz 1991 _ 5.000.000._ lirayı aştığından 1 Eylül 1991. tarihinden itibaren ödeme kaydedici cihaz kullanma mecburiyeti başlayan mükellefler ile Genel Tebliğin 2 nci bölümünün a, b, c, d, e ve f fıkralarında belirtildiği şekilde, 1 Ocak 1991 tarihinden itibaren yeni işe başlama, götürü usulden gerçek usule geçme veya sonradan mecburiyet kapsamına girme gibi nedenlerle 60 gün içerisinde ödeme kaydedici cihaz kullanması gereken mükelleflerden, mecburiyetinin başladığı tarihe kadar cihaz alamayanlara yardımcı olmak amacıyla bu süre 1 Ekim 1991 (1 Ekim dahil) tarihine kadar uzatılmıştır. Ancak, mecburiyetlerinin başlama tarihleri uzatılan ve 1 Ekim 1991 tarihinden önce cihaz temin eden mükellefler, almış oldukları cihazlarını 1 Ekim 1991 tarihini beklemeksizin ilgili vergi dairesine kayıt ve tasdik ettirmek suretiyle derhal kullanmaya başlayacaklardır. Yukarıda belirtilen tarihlerden itibaren ödeme kaydedici cihazları alıp kullanmayan mükellefler, 3482 sayılı Kanunla 3100 sayılı Kanuna eklenen Mükerrer 8 inci maddenin 1 inci fıkrasına göre kaçakçılığa teşebbüs etmiş sayılacaklar ve haklarında Vergi Usul Kanununun 360 ncı maddesine göre işlem yapılacaktır. Tebliğ olunur. (*) Güncelliği Kalmamıştır.

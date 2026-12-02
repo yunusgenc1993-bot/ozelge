@@ -1,0 +1,60 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 10036
+tarih: "2012-08-04"
+belge_no: "28374"
+kanun_no: "197"
+kanun: "MOTORLU TAŞITLAR VERGİSİ KANUNU"
+kanun_id: "441"
+guncelleme: "2025-03-24T20:36:07.080019"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/441/teblig/10036"
+---
+
+# 41 SERİ NO'LU MOTORLU TAŞITLAR VERGİSİ GENEL TEBLİĞİ
+
+MOTORLU TAŞITLAR VERGİSİ GENEL TEBLİĞİ
+
+(SERİ NO: 41)
+
+18/2/2009 tarihli ve 5838 sayılı Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun1 Geçici 2 nci maddesinde, 6009 sayılı Gelir Vergisi Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun2 Geçici 5 inci maddesiyle yapılan değişikliklerin uygulanmasına ilişkin usul ve esaslar 36 Seri No.lu Motorlu Taşıtlar Vergisi Genel Tebliğinde3 açıklanmıştır.
+
+31/5/2012 tarihli ve 6322 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun4 41 inci maddesiyle 5838 sayılı Kanunun Geçici 2 nci maddesinin birinci fıkrasında yer alan "1985" ibaresi "1990" şeklinde, dördüncü fıkrasında yer alan "1998" ibaresi "2000" şeklinde; birinci, ikinci ve dördüncü fıkralarında yer alan "31/12/2011" ibareleri "31/12/2014" şeklinde değiştirilmiş ve 6322 sayılı Kanunun 43 üncü maddesinde, 5838 sayılı Kanunun Geçici 2 nci maddesinde yapılan değişikliğin yayımıtarihinde yürürlüğe gireceği hüküm altına alınmıştır.
+
+Söz konusu düzenlemelere ilişkin açıklamalar bu Tebliğin konusunu oluşturmaktadır.
+
+1. Model Yılı 1990 ve Daha Eski Olan Taşıtlara İlişkin Yapılacak İşlemler
+
+İlgili trafik sicilinde adlarına model yılı 1990 veya daha eski taşıt kayıt ve tescilli bulunan gerçek ve tüzel kişilerin, 36 Seri No.lu Motorlu Taşıtlar Vergisi Genel Tebliğinde yapılan açıklamalar doğrultusunda, taşıtlarını en geç31/12/2014 tarihine kadar il özel idarelerine veya Makina ve Kimya Endüstrisi Kurumu Hurda İşletmesi Müdürlüğühurda müdürlüklerine teslim ederek, Karayolları Trafik Yönetmeliği5 hükümlerine uygun olarak taşıtlarını hurdayaçıkarmak suretiyle kayıt ve tescillerini sildirmeleri halinde, tescil kayıtları silinen taşıtlarına ilişkin olarak 31/12/2014 tarihine kadar tahakkuk etmiş ve ödenmemiş olan motorlu taşıtlar vergisi ile gecikme zammı, gecikme faizi, vergi cezaları ve 28/2/2009 tarihine kadar tescil plakasına kesilen idari para cezaları terkin edilir.
+
+2. Mevcut Olmayan veya Motorlu Taşıt Vasfını Kaybetmiş Olan Taşıtlara İlişkin Yapılacak İşlemler
+
+İlgili trafik tescil kuruluşunda adlarına kayıt ve tescilli model yılı 2000 veya daha eski taşıtı olup, bu taşıtı28/2/2009 tarihi itibarıyla mevcut olmayan veya herhangi bir nedenle motorlu taşıt vasfını kaybetmiş bulunan gerçek ve tüzel kişilerin; 36 Seri No.lu Motorlu Taşıtlar Vergisi Genel Tebliğinde yapılan açıklamalar doğrultusunda, bu durumlarını kanaat verici belgelerle tevsik etmeleri veya trafik tescil kuruluşları tarafından taşıtın mevcut olmadığının kabulü ve bu taşıtlara ait motorlu taşıtlar vergisi asıllarının 1/4'ünü 31/12/2014 tarihine kadar ödemeleri şartıyla, kalan vergi aslı, gecikme zammı, gecikme faizi, vergi cezaları ve 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu'nun 116 ncı maddesine istinaden tescil plakasına kesilen trafik idari para cezalarının tamamının tahsilinden vazgeçilir ve ödemeyi müteakip trafik tescil kayıtları silinir.
+
+5838 sayılı Kanunun Geçici 2 nci maddesinin dokuzuncu fıkrasında, dördüncü fıkra gereğince trafik tescil kayıtları silinecek taşıtların, motorlu taşıt vasfını kaybettikleri haller ile mevcut olmadıklarının kabul edileceği durumlarıtespite ve bu maddenin uygulanmasına ilişkin usul ve esasları belirlemeye, İçişleri ve Maliye bakanlıklarının müştereken yetkili oldukları hükme bağlanmıştır.
+
+Bu itibarla, trafik tescil kuruluşlarınca taşıtın mevcut olmadığının tespiti için 36 Seri No.lu Motorlu Taşıtlar Vergisi Genel Tebliğinde yer alan açıklamalar doğrultusunda yapılacak araştırmalarda, içinde bulunulan takvim yılındanönceki beşinci yılın 1 Ocak tarihi esas alınır.
+
+Örnek:
+
+Mükellef A, adına kayıt ve tescilli 2000 model taşıtın trafik tescil kaydını 2012 yılının Ağustos ayında mevcut olmadığı gerekçesiyle 5838 sayılı Kanunun Geçici 2 nci maddesinin dördüncü fıkrası kapsamında sildirmek için ilgili trafik tescil kuruluşuna müracaat ettiğinde, trafik tescil kuruluşunca yapılacak araştırmalarda 1/1/2007 tarihi esas alınır.
+
+3. Diğer Hususlar
+
+36 Seri No.lu Motorlu Taşıtlar Vergisi Genel Tebliğinin "III- GEÇİCİ 2 NCİ MADDESİNİN UYGULAMASI" bölümü altındaki "A -Model Yılı 1985 ve Daha Eski Olan Taşıtlara İlişkin Yapılacak İşlemler"başlığında ve anılan başlığın altındaki "1- Mükellefler Tarafından Yapılacak İşlemler" kısmında yer alan "1985" ibareleri"1990" şeklinde, anılan bölümün "B- Mevcut Olmayan veya Motorlu Taşıt Vasfını Kaybetmiş Olan Taşıtlara İlişkin Yapılacak İşlemler" başlığı altındaki "1- Taşıtın Mevcut Olmaması veya Motorlu Taşıt Vasfını Kaybetmiş OlmasıHalinde Yapılacak İşlemler" kısmında yer alan 38 Seri No.lu Motorlu Taşıtlar Vergisi Genel Tebliği6 ile değişik"1/1/2006" ibaresi de "içinde bulunulan takvim yılından önceki beşinci yılın 1 Ocak" şeklinde ve anılan Tebliğde yer alan "31/12/2011" ibareleri de "31/12/2014" şeklinde değiştirilmiştir.
+
+Tebliğ olunur.
+
+-------------
+
+1 28/2/2009 tarihli ve 27155 sayılı mükerrer Resmî Gazete'de yayımlanmıştır.
+
+2 1/8/2010 tarihli ve 27659 sayılı Resmî Gazete'de yayımlanmıştır.
+
+3 7/9/2010 tarihli ve 27695 sayılı Resmî Gazete'de yayımlanmıştır.
+
+4 15/6/2012 tarihli ve 28324 sayılı Resmî Gazete'de yayımlanmıştır.
+
+5 18/7/1997 tarihli ve 23053 sayılı mükerrer Resmî Gazete'de yayımlanmıştır.
+
+6 29/4/2011 tarihli ve 27919 sayılı Resmî Gazete'de yayımlanmıştır.

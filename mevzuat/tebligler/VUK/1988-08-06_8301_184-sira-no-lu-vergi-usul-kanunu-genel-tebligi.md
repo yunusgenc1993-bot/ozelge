@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 8301
+tarih: "1988-08-06"
+belge_no: "19891"
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+guncelleme: "2025-03-24T19:38:19.806411"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/teblig/8301"
+---
+
+# 184 SIRA NO'LU VERGİ USUL KANUNU GENEL TEBLİĞİ(*)
+
+5 Temmuz 1988 günlü ve 19863 sayılı Resmi Gazete'de yayımlanan 183 sıra numaralı Vergi Usul Kanunu Genel Tebliği ile 1 Ağustos 1988 tarihinden geçerli olmak üzere masada servis yapılan ve gerçek usulde vergiye tabi olan lokanta, kafeterya, pastane, gazino, bar, pavyon gibi hizmet işletmelerinde adisyon kullanılması zorunluluğu getirilmiştir. Bu tebliğe göre, adisyonların, anlaşmalı matbaalarda bastırılmış olması, sipariş alınırken iki örnek olarak düzenlenmesi ve müşterinin masasına bırakılması gerekmektedir. Adisyon uygulaması ile ilgili olarak aşağıdaki düzenlemelerin yapılması ve tereddüt konusu hususların açıklanması gerekli görülmüştür. 1 - Anılan işletmelerde, ayrıca adisyon masası bulundurulması halinde adisyonun her müşteri masası yerine adisyon masasında bulundurulması yeterli görülmüştür. Ancak, adisyon masasında bulunacak adisyonların müşteri masasına göre ayırımının (numaralanmasının) yapılarak düzenlenmesi gerekmektedir. Hizmetin tamamlanmasından sonra, adisyon müşteriye ibraz edilecek ve bu adisyona dayanılarak hesap ödenecektir. Ayrıca, müşterinin talebi beklenmeksizin derhal fatura, fatura vermeyi gerektirmeyen hallerde de perakende satış fişi düzenlenerek, adisyonun birinci örneği ile birlikte müşteriye verilecektir. 2 - Vergi Usul Kanunu uyarınca vergi mükellefleri tarafından kullanılması zorunlu belgeler kapsamına alınan adisyon, 2978 sayılı Vergi İadesi Hakkında Kanun bakımından harcamaları tevsik edici belge olarak nazara alınmayacaktır. Diğer bir anlatımla adisyonlar tek başına vergi iadesinde geçerli belge sayılmayacaktır. 3 - Sadece çay, kahve ve meşrubat satan kahvehane, çay bahçesi ve çay ocağı gibi işletmeler bilanço veya işletme hesabı esasına göre deftere tabi olsalar bile adisyon kullanmaları söz konusu değildir. Bu yerlerde, masalara servis yapılarak sandviç, poğaca, pasta ve dondurma gibi yiyecek maddeleri de satıldığı takdirde götürü mükellefler dışındakiler adisyon kullanacaklardır. 4 - Self servisten esasına göre işletilen lokanta, kafeterya gibi işletmelerde ayrıca adisyon kullanılmasına gerek bulunmamaktadır. Self servisten maksat, müşterinin yiyecek ve içecek maddelerini alarak kendisine servis yapması ve masaya oturmadan önce fatura veya perakende satış belgesini almasıdır. Masada servis yapılmak suretiyle işletilen işletmelerde, ayrıca self servisin ve paket halinde satışların bulunması halinde, adisyon yalnızca masaya yapılan servisler için kullanılacaktır. 5 - Lokanta, kafeterya, pastane, kahvehane, çay ocağı, çay bahçesi gibi hizmet işletmelerinden iş hacmi ve özellikleri itibariyle götürü usulde vergilendirilenler hiç bir şekilde adisyon kullanmayacaklardır. 6 - Genel Tebliğler ile belirlenen esaslara uygun olarak kullanılmayan her bir adisyon için ayrı ayrı Vergi Usul Kanununun 352-II/7. maddesi uyarınca, II. derece usulsüzlük cezası uygulanacaktır. Tebliğ olunur. (*) 185 no.lu Tebliğ ile yürürlükten kaldırılmıştır.

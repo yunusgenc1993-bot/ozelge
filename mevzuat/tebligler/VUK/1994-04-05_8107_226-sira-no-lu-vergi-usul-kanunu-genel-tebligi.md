@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 8107
+tarih: "1994-04-05"
+belge_no: "21896"
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+guncelleme: "2025-03-24T19:38:18.295114"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/teblig/8107"
+---
+
+# 226 SIRA NO'LU VERGİ USUL KANUNU GENEL TEBLİĞİ
+
+Bilindiği üzere, 213 sayılı Vergi Usul Kanununun ispat edici kağıtlar başlıklı 227. maddesinde, bu Kanuna göre tutulan ve üçüncü şahıslarla olan münasebet ve muamelelere ait kayıtların tevsikinin zorunlu olduğu hükme bağlanmıştır. Bu hükme göre, Türk Parası Kıymetini Koruma Hakkında 32 sayılı Kararda tanımlanan yetkili müesseseler, yaptıkları bütün muameleleri belgelendirmek zorundadırlar. Diğer taraftan, yukarıda sözü edilen Karar ile yetkili müesseselere döviz alış ve satışlarında döviz alım ve satım belgesi düzenleme zorunluluğu getirilmiş ve bu belgelerle ilgili olarak şekle, usule ve esasa ilişkin hususların Merkez Bankasınca belirlenmesi öngörülmüştür. Bu Karar ve Başbakanlık Hazine ve Dış Ticaret Müsteşarlığının Tebliğine dayanılarak bu konuya ilişkin olarak belirlenen usul ve esaslar Türkiye Cumhuriyeti Merkez Bankasının I-M sayılı Genelgesinde açıklanmıştır. Vergi Usul Kanununun mükerrer 257. maddesinin Bakanlığımıza verdiği yetkiye dayanılarak, yukarıda belirtilen Merkez Bankası Genelgesiyle yetkili müesseseler tarafından kullanılması öngörülen belgelerin, aşağıda belirlenen şartları taşımaları kaydıyla Vergi Usul Kanunu uyarınca düzenlenmesi zorunlu belgeler kapsamına alınması uygun görülmüş; bu belgelerle ilgili olarak aşağıdaki düzenlemeler yapılmıştır. Yetkili müesseseler döviz alış ve satışlarında Vergi Usul Kanunu uyarınca, aşağıda belirlenen bilgileri taşıyan döviz alım ve satım belgelerini düzenlemek ve kullanmak zorundadırlar. Düzenlenecek döviz alım ve döviz satım belgelerinde, T.C. Merkez Bankasınca yayımlanan Genelgelere göre bulunması zorunluluğu getirilen bilgilere ilave olarak, belgeyi düzenleyen yetkili müessesenin iş adresi, bağlı olduğu vergi dairesi ve hesap numarasının da bulunması zorunludur. Döviz alım ve satım belgeleri en az iki örnek olarak düzenlenecektir. Bu belgelerin ikiden fazla örnek olarak düzenlenmesi halinde her birinin kaçıncı olduğu belirtilecektir. Döviz alım ve satım belgelerinin yukarıda sayılan bilgileri taşıması şartıyla bilgisayar kullanmak suretiyle düzenlenmesi de mümkün bulunmaktadır. Döviz alım ve satım belgeleri, (Bilgisayarla düzenlenenler dahil) defterdarlıklarla anlaşması bulunan matbaalara bastırılmak veya noterlere tasdik ettirilmek suretiyle kullanılacak ve bu belgelerde belirli bir ölçü aranılmayacaktır. Matbaa işletmecileri, noterler ve yetkili müesseseler; döviz alım ve satım belgelerinin basımında, Vergi Usul Kanunu uyarınca Vergi Mükellefleri Tarafından Kullanılan Belgelerin Basım ve Dağıtımı Hakkında Yönetmelik hükümleri ve bu konuda Bakanlıkça belirlenmiş olan diğer esaslara uyacaklardır. Döviz alım ve satım belgelerinin yukarıda belirtilen şartlara uygun olarak düzenlenmediğinin, kullanılmadığının, bulundurulmadığının veya gerçeğe aykırı olarak düzenlendiğinin tespiti halinde, her bir belge için Vergi Usul Kanununun 353 üncü maddesinin 2 numaralı bendi uyarınca özel usulsüzlük cezası kesilecektir. Bu Genel Tebliğ hükümleri 1 Mayıs 1994 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer. Tebliğ olunur.

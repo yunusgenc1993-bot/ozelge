@@ -1,0 +1,36 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 7897
+tarih: "2019-12-27"
+belge_no: "30991 (2. Mükerrer)"
+kanun_no: "213"
+kanun: "VERGİ USUL KANUNU"
+kanun_id: "434"
+guncelleme: "2025-03-24T19:38:18.200021"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/434/teblig/7897"
+---
+
+# 513 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ
+
+Amaç
+
+MADDE 1 – (1) Bu Tebliğin amacı, 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun 104, mükerrer 115, 153/A, 177, 232, 252, 313, 343, 352 (Kanuna Bağlı Cetvel), 353, 355 ve mükerrer 355 inci maddelerinde yer alıp 2019 yılında uygulanan had ve tutarların yeniden değerleme oranında artırılması suretiyle 1/1/2020 tarihi itibarıyla uygulanacak had ve tutarların belirlenmesine ilişkin hususların açıklanmasıdır.
+
+Yasal düzenlemeler
+
+MADDE 2 – (1) 213 sayılı Kanunun mükerrer 414 üncü maddesinin üçüncü fıkrasında, “Bu Kanunda yer alan maktu hadler ile asgari ve azami miktarları belirtilmiş olan para ile ödenecek ceza miktarları, her yıl bir önceki yıla ilişkin olarak bu Kanun uyarınca belirlenen yeniden değerleme oranında artırılmak suretiyle uygulanır. Bu şekilde hesaplanan maktu had ve miktarların yüzde beşini aşmayan kesirler dikkate alınmaz. Cumhurbaşkanı, bu suretle tespit edilen had ve miktarları yarısına kadar artırmaya veya indirmeye, nispi hadleri ise iki katına kadar artırmaya veya yarısına kadar indirmeye veya tekrar kanuni seviyesine getirmeye yetkilidir.” hükmü yer almaktadır.
+
+Yeniden değerleme oranında artırılan had ve tutarlar
+
+MADDE 3 – (1) 213 sayılı Kanunun mükerrer 414 üncü maddesi hükmü uyarınca, aynı Kanunun 104, mükerrer 115, 153/A, 177, 232, 252, 313, 343, 352 (Kanuna Bağlı Cetvel), 353, 355 ve mükerrer 355 inci maddelerinde yer alıp 2019 yılında uygulanan had ve tutarların, 2019 yılı için %22,58 (yirmi iki virgül elli sekiz) olarak tespit edilen yeniden değerleme oranında artırılması suretiyle belirlenen ve 1/1/2020 tarihinden itibaren uygulanacak olan had ve tutarlar ekli listede gösterilmiştir.
+
+Yürürlük
+
+MADDE 4 – (1) Bu Tebliğ 1/1/2020 tarihinde yürürlüğe girer.
+
+Yürütme
+
+MADDE 5 – (1) Bu Tebliğ hükümlerini Hazine ve Maliye Bakanı yürütür.
+
+Eki için tıklayınız

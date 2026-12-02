@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 9786
+tarih: "2000-12-22"
+belge_no: "24268"
+kanun_no: "492"
+kanun: "HARÇLAR KANUNU"
+kanun_id: "439"
+guncelleme: "2025-03-24T20:27:50.99375"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/439/teblig/9786"
+---
+
+# 37 SERİ NO'LU HARÇLAR KANUNU GENEL TEBLİĞİ
+
+492 sayılı Harçlar Kanununun 17/07/1964 tarihli ve 11756 sayılı Resmi Gazete'de yayımlanmıştır. 4369 sayılı Kanun 29/07/1998 tarihli ve 23417 mükerrer sayılı Resmi Gazete'de yayımlanmıştır. ile değiştirilen mükerrer 138 inci maddesinde, "..... .. Her takvim yılı başından geçerli olmak üzere önceki yılda uygulanan maktu harçlar (maktu ve nispi harçların asgari ve azami miktarlarını belirleyen hadler dahil) o yıl için tespit ve ilan olunan yeniden değerleme oranında artırılır. Bu suretle hesaplanan harç miktarlarında 10.000 lira kesirleri nazara alınmaz." hükmüne yer verilmiş, bu maddenin son paragrafında ise Bakanlar Kurulu, bu Kanuna bağlı tarifelerde yer alan maktu harçları veya bu harçların yeniden değerleme oranı uygulanmak suretiyle belirlenmiş olan tutarları ile nispi harçları, tarifeler yahut tarifelerin ilgili fıkra ve bentleri itibariyle birlikte veya ayrı ayrı olmak üzere; maktu harçlarda yirmi katına, nispi harçları bir katına kadar artırmaya yetkili kılınmıştır. Bakanlığımızca 2000 yılı için yeniden değerleme oranı % 56 08/12/2000 tarihli ve 24254 sayılı Resmi Gazete'de yayımlanmıştır. olarak tespit edilmiştir. Ayrıca, 30/11/2000 tarihli ve 2000/1696 sayılı Bakanlar Kurulu Kararı 08/12/2000 tarihli ve 24254 sayılı Resmi Gazete'de yayımlanmıştır. ile 492 sayılı Kanuna bağlı tarifelerde yer alan ve Kanunla belirlenmiş nispi harçlar % 50 oranında artırılmış, (6) ve (9) sayılı tarifelerde yer alan ve 2000 yılında uygulanan maktu harç miktarlarına yeniden değerleme oranının tatbik edilmesi suretiyle hesaplanan 2001 yılı tutarlarının ise bir kat artırılmak suretiyle uygulanacağı hükme bağlanmıştır. Buna göre, 492 sayılı Kanunun mükerrer 138 inci maddesi hükmü gereğince, Kanuna bağlı tarifelerde yer alan ve 36 Seri No.lu Harçlar Kanunu Genel Tebliği ile tespit edilen maktu harçlar (maktu ve nispi harçların asgari ve azami miktarlarını belirleyen hadler dahil), yeniden değerleme oranında, ayrıca Kanuna bağlı (6) ve (9) sayılı tarifelerde yer alan harçlar yeniden değerleme oranı uygulandıktan sonra bulunan değerin bir katı tutarında, nispi harçlar ise Kanunda yer alan nispetlerin % 50'si oranında artırılmış ve 01/01/2001 tarihinden itibaren uygulanacak miktarları tebliğ ekindeki tarifelerde gösterilmiştir. Ekli (2), (5) ve (7) sayılı tarifelerin bazı pozisyonlarında, (beher rüsum tonilatosundan gibi) birim değer üzerinden alınacak maktu harç tutarları yer almaktadır. Sözü edilen maktu harç tutarlarının, toplam değere tatbiki sonucu bulunacak olan ve asgari ve azami hadler arasında kalan harcın 10.000 lira kesirleri de tahsil edilmeyecektir. Tebliğ olunur. (1) SAYILI TARİFE (Yargı Harçları) (2) SAYILI TARİFE (Noter Harçları) (3) SAYILI TARİFE (Vergi Yargısı Harçları) (4) SAYILI TARİFE (Tapu ve Kadastro İşlemlerinden Alınacak Harçlar) (5) SAYILI TARİFE (Konsolosluk Harçları) (6) SAYILI TARİFE (Pasaport, Vize, İkamet Tezkeresi ve Dışişleri Bakanlığı Tasdik Harçları) (7) SAYILI TARİFE (Gemi ve Liman Harçları) (8) SAYILI TARİFE (İmtiyazname, Ruhsatname ve Diploma Harçları) (9) SAYILI TARİFE (Trafik Harçları)

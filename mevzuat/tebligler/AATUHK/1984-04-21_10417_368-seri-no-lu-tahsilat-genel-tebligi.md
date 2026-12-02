@@ -1,0 +1,16 @@
+---
+tur: "teblig"
+tur_adi: "Genel Tebliğ"
+id: 10417
+tarih: "1984-04-21"
+belge_no: "18379"
+kanun_no: "6183"
+kanun: "AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN"
+kanun_id: "442"
+guncelleme: "2025-03-24T20:40:00.327109"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/442/teblig/10417"
+---
+
+# 368 SERİ NO'LU TAHSİLAT GENEL TEBLİĞİ(*)
+
+Bilindiği üzere, 5682 sayılı Pasaport Kanununun 7 ve 22 nci maddeleri gereğince vergi borçları nedeniyle yurut dışına çıkmaları mahzurlu görülenler hakkında yapılacak işlemler 346, 353, 365 Seri No.lu Tahsilat Genel Tebliğleri ile açıklanmıştı. Ancak, Bakanlığımıza intikal eden olaylardan bazı mükelleflerin yurt dışına çıkmalarının engelendiği, bazı mükelleflerin ise yurt dışına çıkmalarını engelleyen sebeplerin ortadan kalkmasına rağmen tahdidinin devam ettirildiği tesbit edilmiştir. Bu nedenle; 1. Mükelleflerin yurt dışına çıkmasını engelleyen vergi borcu miktarı 1.000.000,_ liraya çıkarılmıştır. 2. Geçici olarak yurt dışına çıkmak isteyen mükelleflerden, vergi borcu miktarı 1.000.000,_ liradan az olanların isimlerinin Emniyet Makamlarına intikal ettirilmesi, Vergi borcu 1.000.000._ lira ve daha fazla olduğu için yurt dışına çıkmaları sakıncalı görülen mükelleflerin bu borçlarını karşılayacak miktarda 6183 sayılı yasa hükümlerine göre teminat göstermeleri halinde yurt dışına çıkmalarına izin verilmesi ve bu durumun derhal ilgili emniyet makamlarına bildirilmesi, gerekmektedir. 3. Yurt dışına çıkma yasağı konulmasınaki amacın kamu alacağının tahsilini güvence altına almak olduğu gözönünde bulundurularak; Emniyet Makamlarına verilecek bilgilerde vergiden borçlu olanların adı, soyadı, baba ve ana adı, doğum tarihi, iş ve ikametgâh yerleri, vergi borcunun mahiyeti ve miktarı, yılı, nev'i ve vadesinin eksiksiz olarak bildirilmesi zorunludur. Bu bilgilerden herhangi birinin eksik olması halinde, Emniyet Makamlarınca tahdit konulmayarak eksik bilgiler tamamlatılmak üzere evrakın derhal ilgili Defterdarlığa iade edilmesi gerekmektedir. 4. Yurt dışına çıkmalarına mani olunan kişilere keyfiyet ayrı bir yazı ile bildirilerek borçlarının mahiyeti, yılı, miktarı ve vadesi ile ne şekilde tasfiye olunabileceği, çıkış tahdidinin kaldırılabilmesi için ne gibi işlemler yapılması gerektiği açıkca belirtilecek ve bu şekilde amme alacağının daha çabuk tahsil edilmesine çalışılacaktır. 5. Yurt dışına çıkmaları yasaklanan mükelleflerin borçları dikkatle takip edilerek, borcun ödenmesi, terkini, teminat altına alınması, tahsil zamanaşımına uğraması gibi tahdit konulmasını gerektiren nedenlerin ortadan kalkması halinde durum derhal ilgili Emniyet Makamlarına bildirilerek mükelleflerin mağdur duruma düşmelerinin önlenmesi gerekmektedir. 6. 1.000.000._ lira ve daha fazla vergi borcu olduğu için yurtdışına çıkması mahzurlu görülenlerin isimleri daha önce ilgili Emniyet Makamlarına bildirilmiş olsa dahi bu genel tebliğin yayımlandığı tarihten itibaren 3 ay içerisinde yeniden İstanbul Emniyet Müdürlüğüne bildirilmesi zorunludur. Vergi borcu 1.000.000._ liradan az olan mükelleflerin geçici olarak yurt dışına çıkmalarına mani olunmak üzere bu tebliğin yayımı tarihinden önce Emniyet Makamlarına tebligat yapılmış olunması halinde ise bu tebligatın derhal geri alınması gerekmektedir. Tebliğ olunur. (*) 395 seri No.lu Tebliğ ile kaldırılmıştır.
