@@ -1,13 +1,13 @@
-name: GİB Güncel Özelge Senkronizasyonu
+name: GİB Güncel Özelge ve Mevzuat Senkronizasyonu
 
 on:
   schedule:
-    # Her gün TSİ 09:00 (UTC 06:00) yeni eklenen özelgeleri kontrol eder
+    # Her gün TSİ 09:00 (UTC 06:00) yeni eklenen özelgeleri ve tüm vergi mevzuatını kontrol eder
     - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "Çalışma modu (incremental: sadece yeniler, full: eksik tüm özelgeler)"
+        description: "Çalışma modu (incremental: sadece yeniler/güncellenenler, full: eksiksiz tarama)"
         required: false
         default: "incremental"
         type: choice
@@ -15,7 +15,7 @@ on:
           - incremental
           - full
       max_pages:
-        description: "Maksimum sayfa sayısı (0 = sınırsız, her sayfa 50 özelge)"
+        description: "Maksimum sayfa sayısı (0 = sınırsız, her sayfa 50 kayıt)"
         required: false
         default: "0"
         type: string
@@ -48,16 +48,23 @@ jobs:
         run: |
           python3 scripts/sync_ozelge.py --mode "$SYNC_MODE" --max-pages "$MAX_PAGES" --delay 0.35
 
-      - name: Yeni özelgeleri commit et ve gönder
+      - name: Güncel vergi mevzuatını (kanun, tebliğ, sirküler, yönetmelik, BKK, CBK, genel yazı, iç genelge, gerekçe) çek
+        env:
+          SYNC_MODE: ${{ inputs.mode || 'incremental' }}
+          MAX_PAGES: ${{ inputs.max_pages || '0' }}
+        run: |
+          python3 scripts/sync_mevzuat.py --mode "$SYNC_MODE" --max-pages "$MAX_PAGES" --delay 0.30
+
+      - name: Yeni kayıtları commit et ve gönder
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain ozelgeler indeks.csv)" ]; then
-            COUNT=$(wc -l < indeks.csv)
-            TOTAL=$((COUNT - 1))
-            git add ozelgeler indeks.csv
-            git commit -m "Otomatik GİB özelge güncellemesi (toplam ${TOTAL} özelge)"
+          if [ -n "$(git status --porcelain ozelgeler indeks.csv mevzuat mevzuat_indeks.csv)" ]; then
+            OZ_COUNT=$(( $(wc -l < indeks.csv) - 1 ))
+            MV_COUNT=$(( $(wc -l < mevzuat_indeks.csv) - 1 ))
+            git add ozelgeler indeks.csv mevzuat mevzuat_indeks.csv
+            git commit -m "Otomatik GİB güncellemesi (özelge: ${OZ_COUNT}, mevzuat: ${MV_COUNT})"
             git push origin main
           else
-            echo "Yeni özelge bulunmadı."
+            echo "Yeni özelge veya mevzuat değişikliği bulunmadı."
           fi
