@@ -1,0 +1,21 @@
+---
+tur: "gerekce"
+tur_adi: "Kanun Gerekçesi"
+id: 122
+tarih: ""
+belge_no: ""
+kanun_no: "4108"
+kanun: "213 SAYILI VERGİ USUL KANUNU, 6183 SAYILI AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN, 193 SAYILI GELİR VERGİSİ KANUNU, 5422 SAYILI KURUMLAR VERGİSİ KANUNU VE 3065 SAYILI KATMA DEĞER VERGİSİ KANUNUNDA DEĞİŞİKLİKLER YAPILMASI HAKKINDA KANUN"
+kanun_id: "499"
+guncelleme: "2025-05-28T14:59:33.276889"
+ek_dosyalar:
+  - "MEVZUAT_GEREKCE/2025/4108_sayili_kanun_gerekce.pdf"
+kaynak: "https://gib.gov.tr/mevzuat/kanun/499/gerekce/122"
+---
+
+# 213 SAYILI VERGİ USUL KANUNU, 6183 SAYILI AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN, 193 SAYILI GELİR VERGİSİ KANUNU, 5422 SAYILI KURUMLAR VERGİSİ KANUNU VE 3065 SAYILI KATMA DEĞER VERGİSİ KANUNUNDA DEĞİŞİKLİKLER YAPILMASI HAKKINDA KA
+
+Buraya tıklayarak gerekçeyi indirebilirsiniz.
+
+## Ek Dosyalar (GİB Portalı)
+- `MEVZUAT_GEREKCE/2025/4108_sayili_kanun_gerekce.pdf`
