@@ -7,7 +7,7 @@ belge_no: "E-92723040-110[6802-148]-147066"
 kanun_no: "6183"
 kanun: "AMME ALACAKLARININ TAHSİL USULÜ HAKKINDA KANUN"
 kanun_id: "442"
-guncelleme: "2026-12-04T18:04:50.992408"
+guncelleme: "2026-12-07T14:49:57.89541"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/442/icgenelge/755"
 ---
 
