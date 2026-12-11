@@ -7,11 +7,11 @@ belge_no: "33440"
 kanun_no: "213"
 kanun: "VERGİ USUL KANUNU"
 kanun_id: "434"
-guncelleme: "2026-11-24T09:18:47.396502"
+guncelleme: "2026-12-10T14:38:42.844642"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/434/teblig/11921"
 ---
 
-# 599 Sıra Nolu Vergi Usul Kanunu Genel Tebliği
+# 599 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ
 
 Bilindiği üzere, 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesinin (B) fıkrasına göre, yeniden değerleme oranı, yeniden değerleme yapılacak yılın Ekim ayında (Ekim ayı dâhil) bir önceki yılın aynı dönemine göre Türkiye İstatistik Kurumunun Yurt İçi Üretici Fiyat Endeksinde meydana gelen ortalama fiyat artış oranı olup bu oranın Hazine ve Maliye Bakanlığınca Resmî Gazete ile ilan edilmesi gerekmektedir.
 

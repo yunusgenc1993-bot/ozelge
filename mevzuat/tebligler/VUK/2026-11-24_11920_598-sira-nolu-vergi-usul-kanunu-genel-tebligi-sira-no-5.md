@@ -7,11 +7,11 @@ belge_no: "33440"
 kanun_no: "213"
 kanun: "VERGİ USUL KANUNU"
 kanun_id: "434"
-guncelleme: "2026-11-24T09:16:40.359559"
+guncelleme: "2026-12-10T14:39:29.515029"
 kaynak: "https://gib.gov.tr/mevzuat/kanun/434/teblig/11920"
 ---
 
-# 598 Sıra Nolu Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ
+# 598 SIRA NOLU VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 509)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ
 
 MADDE 1- 19/10/2019 tarihli ve 30923 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nin “II.Tanımlar ve kısaltmalar” başlıklı bölümünde yer alan “Bilgi Fişi” tanımı yürürlükten kaldırılmıştır.
 
